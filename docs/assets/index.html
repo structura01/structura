@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STRUCTURA · Ecosystem orbiting @gerivanc</title>
+<meta name="description" content="STRUCTURA is a structured ecosystem orbiting @gerivanc: repositories, tools and studies on technology and cybersecurity.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+<meta name="author" content="Gerivan Costa dos Santos">
+<meta property="og:title" content="STRUCTURA · Ecosystem orbiting @gerivanc">
+<meta property="og:description" content="Structure first. Secure code always. Repositories, tools and studies on technology and cybersecurity.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og-image.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/favicon-192.png">
+<style>
+:root{
+  --bg:#000000; --bg2:#05080f; --panel:rgba(10,18,30,.72); --line:rgba(0,240,255,.18);
+  --text:#e6edf3; --muted:#8b97a6; --cyan:#00f0ff; --cyan2:#3ee6ff; --blue:#1f6feb;
+  --magenta:#ff2bd6; --green:#39ff14; --purple:#0d001a;
+  --glow:0 0 18px rgba(0,240,255,.35); --radius:16px;
+  --mono:"JetBrains Mono",Consolas,Menlo,"Courier New",monospace;
+  --sans:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+}
+[data-theme="light"]{
+  --bg:#f4f7fb; --bg2:#e8eef6; --panel:rgba(255,255,255,.85); --line:rgba(0,120,160,.22);
+  --text:#0d1726; --muted:#4f5d70; --cyan:#007f99; --cyan2:#0096b4; --blue:#1f5fd0;
+  --magenta:#c0129d; --green:#178a00; --glow:0 0 0 transparent;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;transition:background .3s,color .3s}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--magenta);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--cyan);color:#000;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+#matrix{position:fixed;inset:0;z-index:-2;opacity:.16;pointer-events:none}
+[data-theme="light"] #matrix{opacity:.07}
+.grid-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%);opacity:.35}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Top bar ===== */
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:3px;color:var(--text);font-size:1.05rem}
+.logo img{height:34px;filter:drop-shadow(0 0 8px rgba(0,240,255,.35))}
+.logo em{font-style:normal;color:var(--cyan)}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{color:var(--muted);font-size:.9rem;padding:8px 12px;border-radius:10px}
+nav a:hover{color:var(--cyan);background:rgba(0,240,255,.08);text-decoration:none}
+.ctrls{display:flex;gap:6px}
+.btn-ic{font:600 .8rem var(--mono);background:transparent;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 10px;cursor:pointer}
+.btn-ic:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:var(--glow)}
+@media (max-width:860px){nav{display:none}.ctrls{margin-left:auto}}
+
+/* ===== Hero ===== */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:80px 0 60px;min-height:calc(100vh - 64px)}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 .78rem var(--mono);color:var(--green);border:1px solid color-mix(in srgb,var(--green) 40%,transparent);background:color-mix(in srgb,var(--green) 8%,transparent);padding:6px 12px;border-radius:999px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+h1{font-size:clamp(2.8rem,7vw,5.4rem);letter-spacing:.08em;line-height:1.05;margin:22px 0 12px;font-weight:900}
+h1 span{background:linear-gradient(90deg,var(--cyan),var(--blue) 60%,var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
+.typed{font:500 clamp(1rem,2vw,1.2rem) var(--mono);color:var(--cyan);min-height:1.8em}
+.typed::after{content:"▋";margin-left:2px;animation:pulse 1s steps(1) infinite}
+.lead{color:var(--muted);font-size:1.08rem;max-width:560px;margin:16px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:13px 22px;border-radius:12px;border:1px solid var(--cyan);color:var(--cyan);transition:.2s}
+.btn:hover{text-decoration:none;box-shadow:var(--glow);transform:translateY(-2px)}
+.btn.solid{background:var(--cyan);color:#000}
+[data-theme="light"] .btn.solid{color:#fff}
+
+/* orbit visual */
+.orbit{position:relative;aspect-ratio:1;width:min(460px,100%);margin:0 auto}
+.core{position:absolute;inset:36%;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle,rgba(0,240,255,.25),transparent 70%)}
+.core img{width:62%;filter:drop-shadow(0 0 16px rgba(0,240,255,.45))}
+.ring{position:absolute;border-radius:50%;border:1px dashed var(--line);animation:spin linear infinite}
+.r1{inset:24%;animation-duration:18s}.r2{inset:12%;animation-duration:32s;animation-direction:reverse}.r3{inset:0;animation-duration:52s}
+.sat{position:absolute;inset:0;transform:rotate(var(--a))}
+.sat b{position:absolute;top:0;left:50%;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:var(--panel);border:1px solid var(--cyan);box-shadow:var(--glow);font-size:1.1rem;
+  transform:translate(-50%,-50%) rotate(calc(-1*var(--a)));animation:cw linear infinite}
+.r1 .sat b{animation-duration:18s}.r3 .sat b{animation-duration:52s}
+.r2 .sat b{animation-duration:32s;animation-name:ccw}
+@keyframes cw{to{transform:translate(-50%,-50%) rotate(calc(-1*var(--a) - 360deg))}}
+@keyframes ccw{to{transform:translate(-50%,-50%) rotate(calc(-1*var(--a) + 360deg))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit-label{position:absolute;bottom:-6px;left:0;right:0;text-align:center;font:500 .78rem var(--mono);color:var(--muted)}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:50px;min-height:auto}.orbit{width:min(340px,86vw)}}
+
+/* ===== Sections ===== */
+section{padding:80px 0}
+.sec-head{margin-bottom:36px}
+.kicker{font:600 .8rem var(--mono);color:var(--magenta);letter-spacing:.15em;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-top:6px}
+.sec-head p{color:var(--muted);max-width:680px;margin-top:8px}
+
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{border-color:var(--cyan);box-shadow:var(--glow);transform:translateY(-4px)}
+.card .ic{font-size:1.8rem}
+.card h3{font-size:1.1rem;margin:10px 0 6px}
+.card p{color:var(--muted);font-size:.95rem}
+@media (max-width:980px){.pillars{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.pillars{grid-template-columns:1fr}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.stat{text-align:center;padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.stat strong{display:block;font:800 2.2rem var(--mono);color:var(--cyan);text-shadow:var(--glow)}
+.stat span{color:var(--muted);font-size:.88rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.filters button{font:600 .82rem var(--mono);background:transparent;color:var(--muted);border:1px solid var(--line);padding:8px 14px;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"],.filters button:hover{color:#000;background:var(--cyan);border-color:var(--cyan)}
+[data-theme="light"] .filters button[aria-pressed="true"]{color:#fff}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.proj{display:flex;flex-direction:column}
+.proj .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.proj .emo{font-size:2rem}
+.badge{font:700 .7rem var(--mono);padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.badge.new{color:var(--magenta);border-color:var(--magenta);background:color-mix(in srgb,var(--magenta) 10%,transparent)}
+.orbit-tag{font:600 .72rem var(--mono);color:var(--cyan);margin-top:12px;letter-spacing:.08em}
+.proj h3{margin:4px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.chips span{font:500 .72rem var(--mono);padding:3px 8px;border-radius:6px;background:rgba(0,240,255,.08);color:var(--cyan2);border:1px solid var(--line)}
+.proj .links{margin-top:auto;display:flex;gap:10px}
+.proj .links a{flex:1;text-align:center;font-weight:700;font-size:.88rem;padding:10px;border-radius:10px;border:1px solid var(--line);color:var(--text)}
+.proj .links a:first-child{border-color:var(--cyan);color:var(--cyan)}
+.proj .links a:hover{text-decoration:none;box-shadow:var(--glow);border-color:var(--cyan)}
+.proj[hidden]{display:none}
+
+/* terminal */
+.term{background:#02060c;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.term .tb{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line);background:#06101c}
+.term .tb i{width:12px;height:12px;border-radius:50%;background:#ff5f57}.term .tb i:nth-child(2){background:#febc2e}.term .tb i:nth-child(3){background:#28c840}
+.term .tb small{margin-left:10px;color:#8b97a6;font:500 .78rem var(--mono)}
+.term pre{padding:22px;font:500 .9rem/1.75 var(--mono);color:#c9d1d9;white-space:pre-wrap;min-height:290px}
+.term .p{color:#39ff14}.term .c{color:#00f0ff}.term .m{color:#ff2bd6}.term .d{color:#6e7a88}
+
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.sk{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.sk div{display:flex;justify-content:space-between;font:600 .88rem var(--mono)}
+.sk .bar2{height:6px;border-radius:6px;background:rgba(0,240,255,.1);margin-top:10px;overflow:hidden}
+.sk .bar2 i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--magenta));transition:width 1.4s ease}
+
+/* contact */
+.contact{text-align:center;padding:50px 24px}
+.contact .cta{justify-content:center;margin-top:24px}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:40px 0 30px;color:var(--muted);font-size:.88rem}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+.foot h4{color:var(--text);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.foot ul{list-style:none}.foot li{margin:6px 0}
+.foot a{color:var(--muted)}.foot a:hover{color:var(--cyan)}
+.keys{margin-top:12px;font:500 .78rem var(--mono)}
+kbd{font:600 .74rem var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:var(--cyan)}
+.copy{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media (max-width:760px){.foot{grid-template-columns:1fr}}
+#toTop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:12px;border:1px solid var(--cyan);background:var(--panel);color:var(--cyan);font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{box-shadow:var(--glow)}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#matrix{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content" data-pt="Pular para o conteúdo">Skip to content</a>
+<canvas id="matrix" aria-hidden="true"></canvas>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="STRUCTURA home"><img src="assets/structura-mark.png" alt="">STRUCTURA<em>.01</em></a>
+    <nav aria-label="Main">
+      <a href="#about" data-en="About" data-pt="Sobre">About</a>
+      <a href="#projects" data-en="Projects" data-pt="Projetos">Projects</a>
+      <a href="#terminal" data-en="Terminal" data-pt="Terminal">Terminal</a>
+      <a href="#stack" data-en="Stack" data-pt="Stack">Stack</a>
+      <a href="#contact" data-en="Contact" data-pt="Contato">Contact</a>
+    </nav>
+    <div class="ctrls">
+      <button class="btn-ic" id="langBtn" title="Language (L)" aria-label="Switch language">PT</button>
+      <button class="btn-ic" id="themeBtn" title="Theme (T)" aria-label="Toggle theme">☀</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ===== HERO ===== -->
+<div class="wrap hero" id="top">
+  <div>
+    <span class="tag"><i></i><span data-en="Satellite online · orbiting @gerivanc" data-pt="Satélite online · em órbita do @gerivanc">Satellite online · orbiting @gerivanc</span></span>
+    <h1><span>STRUCTURA</span></h1>
+    <div class="typed" id="typed" aria-live="polite"></div>
+    <p class="lead" data-en="A structured ecosystem orbiting @gerivanc: repositories, tools and studies on technology and cybersecurity — from password entropy to email authentication."
+       data-pt="Um ecossistema estruturado em órbita do @gerivanc: repositórios, ferramentas e estudos em tecnologia e cibersegurança — da entropia de senhas à autenticação de e-mails.">A structured ecosystem orbiting @gerivanc: repositories, tools and studies on technology and cybersecurity — from password entropy to email authentication.</p>
+    <div class="cta">
+      <a class="btn solid" href="#projects" data-en="Explore the orbit →" data-pt="Explore a órbita →">Explore the orbit →</a>
+      <a class="btn" href="https://github.com/gerivanc" target="_blank" rel="noopener">@gerivanc ↗</a>
+      <a class="btn" href="https://gerivan.me" target="_blank" rel="noopener">gerivan.me ↗</a>
+    </div>
+  </div>
+  <div class="orbit" aria-hidden="true">
+    <div class="ring r3">
+      <div class="sat" style="--a:20deg"><b>🧠</b></div>
+      <div class="sat" style="--a:140deg"><b>🔒</b></div>
+      <div class="sat" style="--a:260deg"><b>🌐</b></div>
+    </div>
+    <div class="ring r2">
+      <div class="sat" style="--a:70deg"><b>🧬</b></div>
+      <div class="sat" style="--a:250deg"><b>🧩</b></div>
+    </div>
+    <div class="ring r1">
+      <div class="sat" style="--a:0deg"><b>🛰️</b></div>
+      <div class="sat" style="--a:120deg"><b>🔐</b></div>
+      <div class="sat" style="--a:240deg"><b>📅</b></div>
+    </div>
+    <div class="core"><img src="assets/structura-mark.png" alt=""></div>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">01 · Mission</div>
+      <h2 data-en="Structure first. Secure code always." data-pt="Estrutura primeiro. Código seguro sempre.">Structure first. Secure code always.</h2>
+      <p data-en="STRUCTURA is the companion account of @gerivanc. Like a satellite, it orbits the main projects and takes care of the structure around them."
+         data-pt="STRUCTURA é a conta satélite do @gerivanc. Como um satélite, ela orbita os projetos principais e cuida da estrutura em volta deles.">STRUCTURA is the companion account of @gerivanc. Like a satellite, it orbits the main projects and takes care of the structure around them.</p>
+    </div>
+    <div class="pillars">
+      <article class="card reveal"><div class="ic">🧱</div>
+        <h3 data-en="Repository scaffolding" data-pt="Criação de repositórios">Repository scaffolding</h3>
+        <p data-en="Templates, conventions and starter structures for new projects." data-pt="Modelos, convenções e estruturas iniciais para novos projetos.">Templates, conventions and starter structures for new projects.</p></article>
+      <article class="card reveal"><div class="ic">🔐</div>
+        <h3 data-en="Cybersecurity" data-pt="Cibersegurança">Cybersecurity</h3>
+        <p data-en="Passwords, entropy, 2FA / FIDO2 and email security: SPF · DKIM · DMARC · ARC · BIMI." data-pt="Senhas, entropia, 2FA / FIDO2 e segurança de e-mail: SPF · DKIM · DMARC · ARC · BIMI.">Passwords, entropy, 2FA / FIDO2 and email security: SPF · DKIM · DMARC · ARC · BIMI.</p></article>
+      <article class="card reveal"><div class="ic">⚙️</div>
+        <h3 data-en="Automation & CI" data-pt="Automação e CI">Automation & CI</h3>
+        <p data-en="GitHub Actions workflows, PyPI packaging, CMake builds and 24/7 monitoring." data-pt="Workflows do GitHub Actions, pacotes no PyPI, builds com CMake e monitoramento 24/7.">GitHub Actions workflows, PyPI packaging, CMake builds and 24/7 monitoring.</p></article>
+      <article class="card reveal"><div class="ic">📚</div>
+        <h3 data-en="Knowledge" data-pt="Conhecimento">Knowledge</h3>
+        <p data-en="Educational material that turns complex security concepts into practical tools." data-pt="Material educativo que transforma conceitos complexos de segurança em ferramentas práticas.">Educational material that turns complex security concepts into practical tools.</p></article>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><strong data-count="8">0</strong><span data-en="projects in orbit" data-pt="projetos em órbita">projects in orbit</span></div>
+      <div class="stat reveal"><strong data-count="4">0</strong><span data-en="orbits" data-pt="órbitas">orbits</span></div>
+      <div class="stat reveal"><strong data-count="3">0</strong><span data-en="languages (PT · EN · DE)" data-pt="idiomas (PT · EN · DE)">languages (PT · EN · DE)</span></div>
+      <div class="stat reveal"><strong>24/7</strong><span data-en="domain monitoring" data-pt="monitoramento de domínio">domain monitoring</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">02 · Project Map</div>
+      <h2 data-en="The orbit" data-pt="A órbita">The orbit</h2>
+      <p data-en="Eight projects in four orbits. Each one has a live version and an open repository." data-pt="Oito projetos em quatro órbitas. Cada um tem versão on-line e repositório aberto.">Eight projects in four orbits. Each one has a live version and an open repository.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button aria-pressed="true" data-f="all" data-en="All" data-pt="Todos">All</button>
+      <button aria-pressed="false" data-f="prod" data-en="Productivity" data-pt="Produtividade">Productivity</button>
+      <button aria-pressed="false" data-f="infra" data-en="Domain & Email" data-pt="Domínio e E-mail">Domain & Email</button>
+      <button aria-pressed="false" data-f="pass" data-en="Passwords" data-pt="Senhas">Passwords</button>
+      <button aria-pressed="false" data-f="ai" data-en="AI" data-pt="IA">AI</button>
+    </div>
+    <div class="projects" id="projGrid"></div>
+  </div>
+</section>
+
+<!-- ===== TERMINAL ===== -->
+<section id="terminal">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">03 · Terminal</div>
+      <h2 data-en="Telemetry session" data-pt="Sessão de telemetria">Telemetry session</h2>
+    </div>
+    <div class="term reveal">
+      <div class="tb"><i></i><i></i><i></i><small>structura@orbit: ~</small></div>
+      <pre id="termOut" aria-live="off"></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STACK ===== -->
+<section id="stack">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">04 · Stack</div>
+      <h2 data-en="Power distribution" data-pt="Distribuição de energia">Power distribution</h2>
+    </div>
+    <div class="stack" id="stackGrid"></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="card contact reveal">
+      <div class="kicker">05 · Contact</div>
+      <h2 data-en="Open a channel" data-pt="Abra um canal">Open a channel</h2>
+      <p style="color:var(--muted);max-width:560px;margin:10px auto 0" data-en="Ideas, issues or collaborations? The core of the system lives at @gerivanc." data-pt="Ideias, issues ou colaborações? O núcleo do sistema está no @gerivanc.">Ideas, issues or collaborations? The core of the system lives at @gerivanc.</p>
+      <div class="cta">
+        <a class="btn solid" href="https://github.com/structura01" target="_blank" rel="noopener">GitHub · structura01</a>
+        <a class="btn" href="https://github.com/gerivanc" target="_blank" rel="noopener">GitHub · gerivanc</a>
+        <a class="btn" href="https://gerivan.me/#contact" target="_blank" rel="noopener" data-en="Contact page ↗" data-pt="Página de contato ↗">Contact page ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top"><img src="assets/structura-mark.png" alt="">STRUCTURA<em>.01</em></a>
+        <p style="margin-top:10px;max-width:420px" data-en="A structured ecosystem orbiting @gerivanc — technology and cybersecurity." data-pt="Um ecossistema estruturado em órbita do @gerivanc — tecnologia e cibersegurança.">A structured ecosystem orbiting @gerivanc — technology and cybersecurity.</p>
+        <p class="keys"><kbd>T</kbd> <span data-en="theme" data-pt="tema">theme</span> · <kbd>L</kbd> <span data-en="language" data-pt="idioma">language</span> · <kbd>Home</kbd> <span data-en="top" data-pt="topo">top</span></p>
+      </div>
+      <div>
+        <h4 data-en="Ecosystem" data-pt="Ecossistema">Ecosystem</h4>
+        <ul>
+          <li><a href="https://gerivan.me" target="_blank" rel="noopener">gerivan.me</a></li>
+          <li><a href="https://github.com/gerivanc" target="_blank" rel="noopener">@gerivanc</a></li>
+          <li><a href="https://github.com/structura01" target="_blank" rel="noopener">@structura01</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="System" data-pt="Sistema">System</h4>
+        <ul>
+          <li><a href="https://url-status.gerivan.me/" target="_blank" rel="noopener">Site Status</a></li>
+          <li><a href="https://mta-sts.gerivan.me/" target="_blank" rel="noopener">MTA-STS</a></li>
+          <li><a href="https://github.com/structura01/structura" target="_blank" rel="noopener" data-en="Source code" data-pt="Código-fonte">Source code</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="yr">2026</span> STRUCTURA · Gerivan Costa dos Santos · <span data-en="All rights reserved" data-pt="Todos os direitos reservados">All rights reserved</span></span>
+      <span data-en="Licensed under the MIT License" data-pt="Licenciado sob a MIT License">Licensed under the MIT License</span>
+    </div>
+  </div>
+</footer>
+<button id="toTop" aria-label="Back to top">︿</button>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let lang=store.get('st-lang')||((navigator.language||'').toLowerCase().startsWith('pt')?'pt':'en');
+let theme=store.get('st-theme')||'dark';
+
+/* ===== Data ===== */
+const P=[
+ {f:'prod',e:'📅',n:'Salve aí na sua Agenda',isNew:1,o:'ORBIT I · PRODUCTIVITY',
+  en:'From a spoken “marca aí” to Google Calendar in seconds, on a live wall-calendar sheet.',
+  pt:'Do “marca aí” falado ao Google Agenda em segundos, numa folhinha de calendário ao vivo.',
+  s:['JavaScript','PWA','PT-BR'],live:'https://salveai.gerivan.me/',repo:'https://github.com/gerivanc/salveai.gerivan.me'},
+ {f:'infra',e:'🛰️',n:'DOMAIN X-RAY · url-status',o:'ORBIT II · DOMAIN & EMAIL',
+  en:'A personal satellite that X-rays any domain and grades its security from A+ to F.',
+  pt:'Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F.',
+  s:['JavaScript','GitHub Actions'],live:'https://url-status.gerivan.me/',repo:'https://github.com/gerivanc/url-status'},
+ {f:'infra',e:'🔐',n:'MTA-STS · gerivan.me',o:'ORBIT II · DOMAIN & EMAIL',
+  en:'The invisible gatekeeper that forces every email to @gerivan.me through an encrypted tunnel.',
+  pt:'O porteiro invisível que obriga todo e-mail para @gerivan.me a passar por um túnel criptografado.',
+  s:['RFC 8461','RFC 8460'],live:'https://mta-sts.gerivan.me/',repo:'https://github.com/gerivanc/mta-sts.gerivan.me'},
+ {f:'pass',e:'🧩',n:'XPhrase Generation v2.0.0',o:'ORBIT III · PASSWORDS',
+  en:'Meaningful passphrases in Portuguese, English and German — with entropy measured to the decimal.',
+  pt:'Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal.',
+  s:['Python','JavaScript','PWA'],live:'https://xphrase.gerivan.me/xphrase.html',repo:'https://github.com/gerivanc/xphrase'},
+ {f:'pass',e:'🧬',n:'DNAPass Password Generator',o:'ORBIT III · PASSWORDS',
+  en:'Passwords inspired by DNA nucleotide sequences, written in modern C++ — unique like every living being.',
+  pt:'Senhas inspiradas em sequências de nucleotídeos do DNA, escritas em C++ moderno — únicas como cada ser vivo.',
+  s:['C++','CMake','PWA'],live:'https://dnapass.gerivan.me/dnapass.html',repo:'https://github.com/gerivanc/dnapass-password-generator'},
+ {f:'pass',e:'🌐',n:'EntroPy Password Generator · Web',o:'ORBIT III · PASSWORDS',
+  en:'EntroPy in the browser: 20 ready-made modes, custom lengths and a live entropy meter.',
+  pt:'O EntroPy no navegador: 20 modos prontos, tamanhos personalizados e medidor de entropia ao vivo.',
+  s:['JavaScript','Web'],live:'https://entropy.gerivan.me/entropyweb.html',repo:'https://github.com/gerivanc/entropy-password-web'},
+ {f:'pass',e:'🔒',n:'EntroPy Password Generator · CLI',o:'ORBIT III · PASSWORDS',
+  en:'The project that started it all: a secure, customizable Python password generator for the terminal.',
+  pt:'O projeto que deu início a tudo: um gerador de senhas seguro e personalizável em Python para o terminal.',
+  s:['Python','CLI','PyPI'],live:'https://pypi.org/project/entropy-password-generator/',liveLbl:'PyPI',repo:'https://github.com/gerivanc/entropy-password-generator'},
+ {f:'ai',e:'🧠',n:'Transformers & Cyber Neural Network',o:'ORBIT IV · AI',
+  en:'Two interactive visualizers that let you watch a neural network learn, live in the browser.',
+  pt:'Dois visualizadores interativos para ver uma rede neural aprendendo, ao vivo no navegador.',
+  s:['JavaScript','TensorFlow.js'],live:'https://transformers.gerivan.me/',repo:'https://github.com/gerivanc/transformers'}
+];
+const SK=[['Python',88],['JavaScript',85],['HTML / CSS',90],['C++',72],['GitHub Actions',80],['Email Auth · SPF/DKIM/DMARC',92],['Rust',35],['Linux · Kali / Parrot',78]];
+const TYPED={en:['// structure first, secure code always','// repos · cybersecurity · authentication','// orbiting @gerivanc since 2026'],
+             pt:['// estrutura primeiro, código seguro sempre','// repositórios · cibersegurança · autenticação','// em órbita do @gerivanc desde 2026']};
+
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function renderProjects(){
+  $('#projGrid').innerHTML=P.map(p=>`
+  <article class="card proj reveal in" data-f="${p.f}">
+    <div class="top"><span class="emo" aria-hidden="true">${p.e}</span>${p.isNew?'<span class="badge new">NEW</span>':'<span class="badge">LIVE</span>'}</div>
+    <div class="orbit-tag">${p.o}</div>
+    <h3>${esc(p.n)}</h3>
+    <p>${esc(p[lang])}</p>
+    <div class="chips">${p.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+    <div class="links">
+      <a href="${p.live}" target="_blank" rel="noopener">${p.liveLbl||(lang==='pt'?'Ver ao vivo':'Live Demo')} ↗</a>
+      <a href="${p.repo}" target="_blank" rel="noopener">${lang==='pt'?'Repositório':'Repository'}</a>
+    </div>
+  </article>`).join('');
+  applyFilter(curFilter);
+}
+let curFilter='all';
+function applyFilter(f){curFilter=f;$$('#projGrid .proj').forEach(c=>c.hidden=!(f==='all'||c.dataset.f===f));
+  $$('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))}
+$$('.filters button').forEach(b=>b.addEventListener('click',()=>applyFilter(b.dataset.f)));
+
+$('#stackGrid').innerHTML=SK.map(([n,v])=>`<div class="sk reveal"><div><span>${n}</span><span>${v}%</span></div><div class="bar2"><i data-w="${v}"></i></div></div>`).join('');
+
+/* ===== Language & theme ===== */
+function applyLang(){
+  document.documentElement.lang=lang==='pt'?'pt-BR':'en';
+  $$('[data-en]').forEach(el=>{el.textContent=el.dataset[lang]});
+  $('#langBtn').textContent=lang==='pt'?'EN':'PT';
+  renderProjects(); restartTyped(); store.set('st-lang',lang);
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$('#themeBtn').textContent=theme==='dark'?'☀':'☾';store.set('st-theme',theme)}
+$('#langBtn').onclick=()=>{lang=lang==='pt'?'en':'pt';applyLang()};
+$('#themeBtn').onclick=()=>{theme=theme==='dark'?'light':'dark';applyTheme()};
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea')||e.ctrlKey||e.metaKey||e.altKey)return;
+  const k=e.key.toLowerCase();
+  if(k==='t')$('#themeBtn').click(); else if(k==='l')$('#langBtn').click();
+  else if(e.key==='Home'){e.preventDefault();scrollTo({top:0,behavior:'smooth'})}
+});
+
+/* ===== Typing ===== */
+let tTimer;
+function restartTyped(){
+  clearTimeout(tTimer); const el=$('#typed'), list=TYPED[lang]; let i=0,j=0,del=false;
+  (function tick(){const w=list[i]; el.textContent=w.slice(0,j);
+    if(!del&&j<w.length){j++;tTimer=setTimeout(tick,55)}
+    else if(!del){del=true;tTimer=setTimeout(tick,1800)}
+    else if(j>0){j--;tTimer=setTimeout(tick,25)}
+    else{del=false;i=(i+1)%list.length;tTimer=setTimeout(tick,300)}})();
+}
+
+/* ===== Terminal ===== */
+const TERM=[
+ ['p','$ ','c','structura --status'],
+ ['d','[ok] satellite STRUCTURA.01 online'],
+ ['d','[ok] core: github.com/gerivanc'],
+ ['p','$ ','c','structura --orbit --list'],
+ ['m','  I   ','','salveai'],
+ ['m','  II  ','','url-status · mta-sts'],
+ ['m','  III ','','xphrase · dnapass · entropy-web · entropy-cli'],
+ ['m','  IV  ','','transformers'],
+ ['p','$ ','c','structura --pillars'],
+ ['d','scaffolding · cybersecurity · automation · knowledge'],
+ ['p','$ ','c','echo "Structure first. Secure code always."'],
+ ['','Structure first. Secure code always.']
+];
+let termDone=false;
+function runTerm(){
+  if(termDone)return; termDone=true; const out=$('#termOut'); let line=0;
+  (function next(){ if(line>=TERM.length){out.innerHTML+='<span class="p">$ </span><span class="typed-cur">▋</span>';return}
+    const t=TERM[line++]; let html='';
+    for(let k=0;k<t.length;k+=2){html+=t[k]?`<span class="${t[k]}">${esc(t[k+1])}</span>`:esc(t[k+1])}
+    out.innerHTML+=html+'\n'; setTimeout(next,t[0]==='p'?520:180)})();
+}
+
+/* ===== Reveal / counters / bars ===== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return; const el=e.target; el.classList.add('in');
+  el.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;let v=0;const s=setInterval(()=>{n.textContent=++v;if(v>=to)clearInterval(s)},120)});
+  el.querySelectorAll('.bar2 i').forEach(b=>b.style.width=b.dataset.w+'%');
+  if(el.classList.contains('term'))runTerm();
+  io.unobserve(el);
+}),{threshold:.2});
+function observe(){$$('.reveal:not(.in)').forEach(el=>io.observe(el))}
+
+/* ===== Matrix rain ===== */
+const cv=$('#matrix'),cx=cv.getContext('2d');let cols=[],fs=16;
+function size(){cv.width=innerWidth;cv.height=innerHeight;cols=Array(Math.ceil(cv.width/fs)).fill(0).map(()=>Math.random()*-50)}
+addEventListener('resize',size);size();
+const CH='01ACGTSTRUCTURA{}<>/#$';
+(function rain(){
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  cx.fillStyle=theme==='dark'?'rgba(0,0,0,.08)':'rgba(244,247,251,.12)';cx.fillRect(0,0,cv.width,cv.height);
+  cx.font=fs+'px monospace';
+  cols.forEach((y,i)=>{cx.fillStyle=Math.random()>.97?'#ff2bd6':'#00f0ff';cx.fillText(CH[Math.random()*CH.length|0],i*fs,y*fs);
+    cols[i]=y*fs>cv.height&&Math.random()>.975?0:y+1});}
+  setTimeout(()=>requestAnimationFrame(rain),55);
+})();
+
+/* ===== Misc ===== */
+addEventListener('scroll',()=>$('#toTop').classList.toggle('show',scrollY>600),{passive:true});
+$('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+$('#yr').textContent=Math.max(2026,new Date().getFullYear());
+
+applyTheme(); applyLang(); observe();
+})();
+</script>
+</body>
+</html>
