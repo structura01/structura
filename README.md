@@ -14,6 +14,7 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 [![Main profile](https://img.shields.io/badge/core-@gerivanc-00ffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/gerivanc)
 [![Website](https://img.shields.io/badge/web-gerivan.me-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://gerivan.me)
 [![Status](https://img.shields.io/badge/status-url--status-2ea043?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0d1117)](https://url-status.gerivan.me)
+[![Visitors](https://komarev.com/ghpvc/?username=structura01&label=VISITORS&style=for-the-badge&color=3ee6ff&labelColor=0d1117)](https://structura01.github.io/structura/)
 [![Pages deploy](https://img.shields.io/github/deployments/structura01/structura/github-pages?label=pages&style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/structura01/structura/deployments)
 
 **[🌐 Visit the site](https://structura01.github.io/structura/)** · **[🇧🇷 Versão em português](#-versão-em-português)**
