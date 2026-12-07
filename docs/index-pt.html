@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Strict CSP: external files only (no inline script/style), self-hosted fonts — same design system as gerivan.me -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://img.shields.io https://komarev.com; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+<title>STRUCTURA — Estrutura primeiro. Código seguro sempre.</title>
+<meta name="description" content="STRUCTURA é um ecossistema estruturado que orbita o @gerivanc: repositórios, ferramentas e estudos de tecnologia e cibersegurança.">
+<meta name="author" content="Gerivan Costa dos Santos">
+<link rel="canonical" href="https://structura01.github.io/structura/index-pt.html">
+<link rel="alternate" hreflang="en" href="https://structura01.github.io/structura/">
+<link rel="alternate" hreflang="pt-BR" href="https://structura01.github.io/structura/index-pt.html">
+<link rel="alternate" hreflang="x-default" href="https://structura01.github.io/structura/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STRUCTURA">
+<meta property="og:url" content="https://structura01.github.io/structura/index-pt.html">
+<meta property="og:title" content="STRUCTURA — Estrutura primeiro. Código seguro sempre.">
+<meta property="og:description" content="STRUCTURA é um ecossistema estruturado que orbita o @gerivanc: repositórios, ferramentas e estudos de tecnologia e cibersegurança.">
+<meta property="og:image" content="https://structura01.github.io/structura/assets/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="STRUCTURA — Estrutura primeiro. Código seguro sempre.">
+<meta name="twitter:description" content="STRUCTURA é um ecossistema estruturado que orbita o @gerivanc: repositórios, ferramentas e estudos de tecnologia e cibersegurança.">
+<meta name="twitter:image" content="https://structura01.github.io/structura/assets/og-image.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/favicon-192.png">
+<link rel="preload" href="fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=124d68a4b1">
+<link rel="stylesheet" href="assets/css/structura.css?v=c6e3cd1616">
+<script src="assets/js/prefs.js?v=81582bc644"></script>
+<script src="assets/js/site.js?v=199a79d8df" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://structura01.github.io/structura/", "name": "STRUCTURA", "inLanguage": ["en", "pt-BR"], "author": {"@type": "Person", "name": "Gerivan Costa dos Santos", "url": "https://gerivan.me/", "sameAs": ["https://github.com/gerivanc", "https://github.com/structura01"]}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="scan" aria-hidden="true"></div>
+
+<div id="boot" aria-hidden="true" data-lines="[[&quot;[ 0.001 ] link      structura01 → @gerivanc ......&quot;, &quot; em órbita ✓&quot;], [&quot;[ 0.044 ] handshake TLS 1.3 · HSTS ..................&quot;, &quot; seguro ✓&quot;], [&quot;[ 0.090 ] scaffold  repos · modelos · convenções ...&quot;, &quot; pronto ✓&quot;], [&quot;[ 0.137 ] verify    SPF · DKIM · DMARC · MTA-STS ....&quot;, &quot; alinhado ✓&quot;], [&quot;[ 0.181 ] seed      CSPRNG entropy pool ..............&quot;, &quot; 833 bits ✓&quot;], [&quot;[ 0.222 ] auth      chave FIDO2 · 2FA ...............&quot;, &quot; ESTRUTURA ONLINE 🛰️&quot;]]">
+  <div class="door l"></div><div class="door r"></div><div class="seam"></div>
+  <div class="boot-in"><svg class="boot-g" viewBox="0 0 512 512"><path class="bg-frame" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="bg-g" d="M362 168L334 144H188L148 184V220L188 256H324L364 292V328L324 368H150"/></svg>
+  <pre id="bootLog"></pre></div>
+  <p class="boot-skip">clique ou aperte qualquer tecla para pular ›</p>
+</div>
+
+<header class="topbar">
+  <div class="wrap tb-in">
+    <a class="brand" href="#top" aria-label="STRUCTURA"><svg viewBox="0 0 512 512" aria-hidden="true"><path class="b-f" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="b-g" d="M362 168L334 144H188L148 184V220L188 256H324L364 292V328L324 368H150"/></svg><span>STRUCTURA<em>.01</em></span></a>
+    <a class="tb-views" href="https://github.com/structura01" target="_blank" rel="noopener noreferrer" title="Contador de visitas ao perfil"><img src="https://komarev.com/ghpvc/?username=structura01&amp;style=for-the-badge&amp;color=3ee6ff&amp;labelColor=000000" alt="Contador de visitas ao perfil" decoding="async" width="184" height="28"></a>
+    <nav class="tb-nav" aria-label="Seções da página"><ul><li><a href="#welcome">Missão</a></li><li><a href="#projects">Projetos</a></li><li><a href="#terminal">Terminal</a></li><li><a href="#contact">Contato</a></li></ul></nav>
+    <div class="tb-act">
+      <a class="lang" href="index.html" hreflang="en" lang="en" title="English"><b>PT</b><span aria-hidden="true">/</span>EN<span class="sr"> — English</span></a>
+      <button class="ibtn" id="a11yBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="a11y" title="Acessibilidade e opções de exibição"><span aria-hidden="true">Aa</span><span class="sr">Acessibilidade e opções de exibição</span></button>
+      <button class="ibtn" id="themeBtn" type="button" title="Alternar tema claro / escuro"><span aria-hidden="true" class="th-i"></span><span class="sr">Alternar tema claro / escuro</span></button>
+    </div>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+
+<div class="a11y frame" id="a11y" role="dialog" aria-modal="false" aria-labelledby="a11yT" hidden>
+  <p class="a11y-t" id="a11yT">Exibição</p>
+  <div class="a11y-row"><span>Tamanho do texto</span><div class="seg" data-pref="fs"><button type="button" data-v="1">A</button><button type="button" data-v="2">A+</button><button type="button" data-v="3">A++</button></div></div>
+  <div class="a11y-row"><span>Animações</span><div class="seg" data-pref="motion"><button type="button" data-v="on">Ligadas</button><button type="button" data-v="off">Desligadas</button></div></div>
+  <div class="a11y-row"><span>Tema</span><div class="seg" data-pref="theme"><button type="button" data-v="dark">Escuro</button><button type="button" data-v="light">Claro</button></div></div>
+  <div class="a11y-row"><span>Contraste</span><div class="seg" data-pref="contrast"><button type="button" data-v="normal">Normal</button><button type="button" data-v="high">Alto</button></div></div>
+  <button type="button" class="btn btn-sm btn-ghost a11y-x" id="a11yX">Fechar</button>
+</div>
+
+<nav class="rail" aria-label="Seções da página"><a class="rail-up" href="#top" aria-label="Voltar ao topo">︿</a><ol><li><a href="#top" data-sec="top"><span class="rl">STRUCTURA</span></a></li><li><a href="#welcome" data-sec="welcome"><span class="rl">Missão</span></a></li><li><a href="#spec" data-sec="spec"><span class="rl">Ficha técnica</span></a></li><li><a href="#projects" data-sec="projects"><span class="rl">A órbita</span></a></li><li><a href="#terminal" data-sec="terminal"><span class="rl">Telemetria</span></a></li><li><a href="#contact" data-sec="contact"><span class="rl">Contato</span></a></li></ol></nav>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <canvas id="tunnel" aria-hidden="true"></canvas>
+  <div class="hero-words" aria-hidden="true"><span class="hw hw0">ESTRUTURA</span><span class="hw hw1">ENTROPIA</span><span class="hw hw2">ZERO TRUST</span><span class="hw hw3">SATÉLITE</span><span class="hw hw4">FIDO2</span><span class="hw hw5">CÓDIGO SEGURO</span></div>
+  <div class="hero-in wrap">
+    <p class="eyebrow">// structura01 · satélite do @gerivanc · 2026</p>
+    <h1 id="hero-h" class="hero-name"><span class="gl" data-t="STRUC">STRUC</span><span class="gl n2" data-t="TURA">TURA</span></h1>
+    <p class="hero-sub">Estrutura primeiro. Código seguro sempre.</p>
+    <p class="hero-role">Um ecossistema estruturado que orbita o <b>@gerivanc</b>: repositórios, ferramentas e estudos de <b>tecnologia</b> e <b>cibersegurança</b></p>
+    <p class="typer" aria-hidden="true" data-phrases="[&quot;estrutura primeiro. código seguro sempre.&quot;, &quot;orbitando o @gerivanc desde 2026. 🛰️&quot;, &quot;modelos, convenções, repositórios iniciais.&quot;, &quot;SPF · DKIM · DMARC · MTA-STS.&quot;, &quot;senhas nascidas de um CSPRNG.&quot;, &quot;segurança que você vê, executa e audita.&quot;]"><span class="tp-p">&gt;</span> <span id="typer">estrutura primeiro. código seguro sempre.</span><span class="caret"></span></p>
+    <div class="hero-cta"><a class="btn btn-lg" href="#projects">Explorar a órbita <span aria-hidden="true">→</span></a><a class="btn btn-lg btn-ghost" href="https://github.com/gerivanc" target="_blank" rel="noopener noreferrer">Núcleo · @gerivanc</a><a class="btn btn-lg btn-ghost" href="https://gerivan.me/" target="_blank" rel="noopener noreferrer">gerivan.me ↗</a></div>
+    <ul class="hero-stats"><li><b class="count" data-to="8">8</b><span>projetos em órbita</span></li><li><b class="count" data-to="4">4</b><span>órbitas</span></li><li><b class="count" data-to="7">7</b><span>apps web no ar</span></li><li><b class="count" data-to="3">3</b><span>idiomas: PT · EN · DE</span></li></ul>
+  </div>
+  <a class="cue" href="#welcome" aria-hidden="true" tabindex="-1"><span>scroll</span><i></i></a>
+</section>
+
+<section class="sec reveal" id="welcome" aria-labelledby="welcome-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>MISSÃO</span><span>MISSÃO</span><span>MISSÃO</span></div><p class="tag "><span>Missão</span></p><h2 class="sec-title" id="welcome-title">Estrutura primeiro. Código seguro sempre.</h2></header>
+    <div class="welcome-grid">
+      <blockquote class="big-quote frame"><p>“Um satélite não compete com o planeta. Ele mantém a órbita limpa, medida e no horário.”</p></blockquote>
+      <div class="prose"><p><strong>STRUCTURA</strong> é a conta parceira do <a href="https://github.com/gerivanc" target="_blank" rel="noopener noreferrer"><strong>@gerivanc</strong></a>. Como um satélite, ela orbita os projetos principais e cuida da <strong>estrutura ao redor deles</strong>: como os repositórios nascem, são documentados, testados e mantidos seguros.</p><p>Cada projeto abaixo vive no núcleo, <strong>@gerivanc</strong>, e segue a mesma anatomia — <em>o que é, como funciona e um jeito de testar agora</em>. Escolha uma órbita e entre direto:</p></div>
+    </div>
+    <div class="pillars"><div class="frame"><span class="pi" aria-hidden="true">🧱</span><h3>Estrutura de repositórios</h3><p>Modelos, convenções e estruturas iniciais para novos projetos.</p></div><div class="frame"><span class="pi" aria-hidden="true">🔐</span><h3>Cibersegurança</h3><p>Senhas, entropia, 2FA / FIDO2 e segurança de e-mail: SPF · DKIM · DMARC · ARC · BIMI.</p></div><div class="frame"><span class="pi" aria-hidden="true">⚙️</span><h3>Automação &amp; CI</h3><p>Workflows do GitHub Actions, empacotamento no PyPI, builds com CMake e monitoramento 24/7.</p></div><div class="frame"><span class="pi" aria-hidden="true">📚</span><h3>Conhecimento</h3><p>Material educativo que transforma conceitos complexos de segurança em ferramentas práticas.</p></div></div>
+    <div class="orbit-idx"><div class="orbit-col"><h3 class="orbit-h"><span aria-hidden="true">📅</span> Órbita · Produtividade no Dia a Dia</h3><ul><li><a href="#salveai"><span class="oi-ico" aria-hidden="true">📅</span><span class="oi-t"><span class="new">NOVO</span>Salve aí na sua Agenda</span><span class="oi-b">Do “marca aí” falado ao Google Agenda em segundos, numa folhinha de parede ao vivo.</span><span class="oi-s">JavaScript · PWA · 🇧🇷 PT-BR</span></a></li></ul></div><div class="orbit-col"><h3 class="orbit-h"><span aria-hidden="true">🛡️</span> Órbita · Defesa de Domínio e E-mail</h3><ul><li><a href="#domain-xray"><span class="oi-ico" aria-hidden="true">🛰️</span><span class="oi-t">DOMAIN X-RAY · url-status</span><span class="oi-b">Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F.</span><span class="oi-s">JavaScript · GitHub Actions</span></a></li><li><a href="#mta-sts"><span class="oi-ico" aria-hidden="true">🔐</span><span class="oi-t">MTA-STS · gerivan.me</span><span class="oi-b">O porteiro invisível que obriga todo e-mail para @gerivan.me a passar por um túnel criptografado.</span><span class="oi-s">RFC 8461 · RFC 8460</span></a></li></ul></div><div class="orbit-col"><h3 class="orbit-h"><span aria-hidden="true">🔑</span> Órbita · Laboratório de Senhas e Frases-senha</h3><ul><li><a href="#xphrase"><span class="oi-ico" aria-hidden="true">🧩</span><span class="oi-t">XPhrase Generation v2.0.0</span><span class="oi-b">Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal.</span><span class="oi-s">Python · JavaScript · PWA</span></a></li><li><a href="#dnapass"><span class="oi-ico" aria-hidden="true">🧬</span><span class="oi-t">DNAPass Password Generator</span><span class="oi-b">Senhas inspiradas nas sequências de nucleotídeos do DNA, em C++ moderno — únicas como cada ser vivo.</span><span class="oi-s">C++ · CMake · PWA</span></a></li><li><a href="#entropy-web"><span class="oi-ico" aria-hidden="true">🌐</span><span class="oi-t">EntroPy Password Generator · Web</span><span class="oi-b">O EntroPy no navegador: 20 modos prontos, tamanhos personalizados e medidor de entropia ao vivo.</span><span class="oi-s">JavaScript · Web</span></a></li><li><a href="#entropy-cli"><span class="oi-ico" aria-hidden="true">🔒</span><span class="oi-t">EntroPy Password Generator · CLI</span><span class="oi-b">O projeto que começou tudo: um gerador de senhas seguro e personalizável em Python, para o terminal.</span><span class="oi-s">Python · CLI · PyPI</span></a></li></ul></div><div class="orbit-col"><h3 class="orbit-h"><span aria-hidden="true">🧠</span> Órbita · Visualização de IA</h3><ul><li><a href="#neural-network"><span class="oi-ico" aria-hidden="true">🧠</span><span class="oi-t">Transformers &amp; Cyber Neural Network</span><span class="oi-b">Dois visualizadores interativos para ver uma rede neural aprender, ao vivo no navegador.</span><span class="oi-s">JavaScript · TensorFlow.js</span></a></li></ul></div></div>
+    <p class="star-note">⭐ Se um projeto te ajudar, deixe uma estrela — isso mantém as ideias fluindo!</p>
+  </div>
+</section>
+
+<section class="sec reveal" id="spec" aria-labelledby="spec-title"><div class="wrap"><header class="sec-head"><div class="echo" aria-hidden="true"><span>SPECS</span><span>SPECS</span><span>SPECS</span></div><p class="tag "><span>Ficha técnica</span></p><h2 class="sec-title" id="spec-title">A órbita em números.</h2><p class="sec-intro">Cada número abaixo vem de um projeto real — toque num cartão para ir direto a ele.</p></header><ul class="spec"><li><a class="frame spec-i" href="#entropy-cli"><span class="spec-h">#ENTROPIA</span><span class="spec-n"><b class="count" data-to="833" data-loc="pt-BR">833</b><small>bits</small></span><span class="spec-t">Entropia máxima de uma única senha — modo 20, 128 caracteres.</span><span class="spec-go">EntroPy · CLI →</span></a></li><li><a class="frame spec-i" href="#xphrase"><span class="spec-h">#GRAMÁTICA</span><span class="spec-n"><b class="count" data-to="109953" data-loc="pt-BR">109.953</b><small>frases</small></span><span class="spec-t">Frases com sentido por idioma, sorteadas por um CSPRNG.</span><span class="spec-go">XPhrase →</span></a></li><li><a class="frame spec-i" href="#mta-sts"><span class="spec-h">#SEGURANÇA</span><span class="spec-n"><b class="count" data-to="99" data-loc="pt-BR">99</b><small>/ 100</small></span><span class="spec-t">Nota A+ do gerivan.me depois do reforço do e-mail.</span><span class="spec-go">MTA-STS →</span></a></li><li><a class="frame spec-i" href="#domain-xray"><span class="spec-h">#VIGILÂNCIA</span><span class="spec-n"><b class="count" data-to="15" data-loc="pt-BR">15</b><small>min</small></span><span class="spec-t">Intervalo do monitor 24/7 que vigia a frota.</span><span class="spec-go">DOMAIN X-RAY →</span></a></li></ul></div></section>
+
+<section class="sec" id="projects" aria-labelledby="proj-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>ÓRBITA</span><span>ÓRBITA</span><span>ÓRBITA</span></div><p class="tag "><span>A órbita</span></p><h2 class="sec-title" id="proj-title">Oito projetos. Quatro órbitas. Um padrão.</h2><p class="sec-intro">Cada projeto tem uma <strong>versão no ar</strong> e um <strong>repositório aberto</strong> no núcleo, <strong>@gerivanc</strong>.</p></header>
+    <nav class="orbit-tabs" aria-label="Ir para uma órbita"><ul><li><a href="#orbit-productivity" data-orbit="productivity"><span aria-hidden="true">📅</span>Produtividade no Dia a Dia</a></li><li><a href="#orbit-defense" data-orbit="defense"><span aria-hidden="true">🛡️</span>Defesa de Domínio e E-mail</a></li><li><a href="#orbit-lab" data-orbit="lab"><span aria-hidden="true">🔑</span>Laboratório de Senhas e Frases-senha</a></li><li><a href="#orbit-ai" data-orbit="ai"><span aria-hidden="true">🧠</span>Visualização de IA</a></li></ul></nav>
+    <div class="orbit" id="orbit-productivity"><p class="orbit-tag tag"><span>📅 Órbita · Produtividade no Dia a Dia</span></p>
+<article class="pj reveal" id="salveai" aria-labelledby="salveai-h">
+  <div class="pj-num" aria-hidden="true"><b>01</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">📅</span><p class="pj-date"><span class="new">NOVO</span>dez 2026</p></div>
+    <h3 id="salveai-h">Salve aí na sua Agenda</h3>
+    <p class="pj-lede">Do “marca aí” ao Google Agenda em segundos — numa folhinha de parede que mostra o compromisso enquanto você digita.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>🇧🇷 App 100% em português</li><li>JavaScript puro</li><li>PWA · offline</li><li>Sem servidor</li><li>Sem cadastro</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://salveai.gerivan.me/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🌍</span>Demo ao vivo</a><a class="btn btn-ghost" href="https://github.com/gerivanc/salveai.gerivan.me#readme" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📚</span>Documentação</a><a class="btn" href="https://github.com/gerivanc/salveai.gerivan.me" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a><a class="btn btn-ghost" href="https://github.com/gerivanc/salveai.gerivan.me/blob/main/docs/core.js" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💾</span>Ver o código</a></div>
+    <blockquote class="pj-quote"><p>&quot;Do “marca aí” à sua agenda — antes que o compromisso se perca. 📅&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 01</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>📅</b><i></i></div><p class="orb-k">Produtividade no Dia a Dia</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>https://salveai.gerivan.me/?titulo=Plantão&amp;local=Biblioteca&amp;hora=14:00&amp;duracao=120</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">Salve aí na sua Agenda</p></div>
+</article>
+    </div>
+    <div class="orbit" id="orbit-defense"><p class="orbit-tag tag"><span>🛡️ Órbita · Defesa de Domínio e E-mail</span></p>
+<article class="pj reveal flip" id="domain-xray" aria-labelledby="domain-xray-h">
+  <div class="pj-num" aria-hidden="true"><b>02</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">🛰️</span><p class="pj-date">🛡️</p></div>
+    <h3 id="domain-xray-h">DOMAIN X-RAY · url-status</h3>
+    <p class="pj-lede">Um satélite pessoal para qualquer domínio da Internet — sem backend, sem chaves de API, apenas o seu navegador.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>JavaScript</li><li>GitHub Actions</li><li>Sem backend</li><li>Zero chaves de API</li><li>Monitor 24/7</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://url-status.gerivan.me/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🛰️</span>Abrir o satélite</a><a class="btn btn-ghost" href="https://gerivan.me/status.html#NS/gerivan.me" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📡</span>Monitor 24/7</a><a class="btn" href="https://github.com/gerivanc/url-status" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a><a class="btn btn-ghost" href="https://github.com/gerivanc/url-status/blob/main/docs/index.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💾</span>Ver o código</a></div>
+    <blockquote class="pj-quote"><p>&quot;Em standby na órbita · desperto quando chamado · retransmitindo tudo o que ouve 🛰️&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 02</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>🛰️</b><i></i></div><p class="orb-k">Defesa de Domínio e E-mail</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>X-RAY gerivan.me  →  DNS · RDAP · BGP · GeoIP · CT · WebCrypto  →  Grade A+ (99/100)</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">DOMAIN X-RAY · url-status</p></div>
+</article>
+<article class="pj reveal" id="mta-sts" aria-labelledby="mta-sts-h">
+  <div class="pj-num" aria-hidden="true"><b>03</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">🔐</span><p class="pj-date">🛡️</p></div>
+    <h3 id="mta-sts-h">MTA-STS · gerivan.me</h3>
+    <p class="pj-lede">O porteiro invisível que obriga todo e-mail destinado a @gerivan.me a viajar dentro de um túnel criptografado.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>MTA-STS · RFC 8461</li><li>TLS-RPT · RFC 8460</li><li>DNS</li><li>GitHub Pages</li><li>Nota A+</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://mta-sts.gerivan.me/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🔐</span>Abrir o portal</a><a class="btn btn-ghost" href="https://mta-sts.gerivan.me/.well-known/mta-sts.txt" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📜</span>Política ao vivo</a><a class="btn" href="https://github.com/gerivanc/mta-sts.gerivan.me" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a><a class="btn btn-ghost" href="https://github.com/gerivanc/mta-sts.gerivan.me/blob/main/docs/.well-known/mta-sts.txt" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💾</span>Ver o código</a></div>
+    <blockquote class="pj-quote"><p>&quot;Protegido por MTA-STS e TLS-RPT 🔐&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 03</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>🔐</b><i></i></div><p class="orb-k">Defesa de Domínio e E-mail</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">MTA-STS · gerivan.me</p></div>
+</article>
+    </div>
+    <div class="orbit" id="orbit-lab"><p class="orbit-tag tag"><span>🔑 Órbita · Laboratório de Senhas e Frases-senha</span></p>
+<article class="pj reveal flip" id="xphrase" aria-labelledby="xphrase-h">
+  <div class="pj-num" aria-hidden="true"><b>04</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">🧩</span><p class="pj-date">🔑</p></div>
+    <h3 id="xphrase-h">XPhrase Generation v2.0.0</h3>
+    <p class="pj-lede">Fácil de lembrar para você, aleatória para todo o resto — frases reais com gramática de verdade em português, inglês e alemão, com entropia medida até a casa decimal.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>CLI em Python</li><li>JavaScript</li><li>PWA · offline</li><li>CSPRNG</li><li>🇧🇷 🇬🇧 🇩🇪</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://xphrase.gerivan.me/xphrase.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📲</span>Demo · Instalar o app</a><a class="btn btn-ghost" href="https://xphrase.gerivan.me/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📚</span>Documentação interativa</a><a class="btn" href="https://github.com/gerivanc/xphrase" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a><a class="btn btn-ghost" href="https://github.com/gerivanc/xphrase/blob/main/src/xphrase/grammar.py" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💾</span>Ver o código</a></div>
+    <blockquote class="pj-quote"><p>&quot;Fácil de lembrar para você · aleatória para todo o resto 🧩&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 04</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>🧩</b><i></i></div><p class="orb-k">Laboratório de Senhas e Frases-senha</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>PT  Toda grande descoberta começa com uma pergunta.
+EN  Every great discovery begins with a question.
+DE  Jede große Entdeckung beginnt mit einer Frage.</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">XPhrase Generation v2.0.0</p></div>
+</article>
+<article class="pj reveal" id="dnapass" aria-labelledby="dnapass-h">
+  <div class="pj-num" aria-hidden="true"><b>05</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">🧬</span><p class="pj-date">🔑</p></div>
+    <h3 id="dnapass-h">DNAPass Password Generator</h3>
+    <p class="pj-lede">Assim como cada sequência de DNA é única para cada ser vivo, cada senha do DNAPass é exclusiva.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>C++ moderno</li><li>CMake · g++ · Clang</li><li>CLI</li><li>PWA · offline</li><li>Sem dependências</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://dnapass.gerivan.me/dnapass.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🌍</span>Demo ao vivo</a><a class="btn btn-ghost" href="https://dnapass.gerivan.me/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📚</span>Documentação interativa</a><a class="btn" href="https://github.com/gerivanc/dnapass-password-generator" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a><a class="btn btn-ghost" href="https://github.com/gerivanc/dnapass-password-generator/blob/main/dnapass_password_generator/dnapass_generator.cpp" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💾</span>Ver o código</a></div>
+    <blockquote class="pj-quote"><p>&quot;Onde a biologia encontra a cibersegurança — e a inovação começa. 🧬&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 05</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>🧬</b><i></i></div><p class="orb-k">Laboratório de Senhas e Frases-senha</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>$ ./dnapass_generator --length 45
+$ ./dnapass_generator -l 32 --no-special</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">DNAPass Password Generator</p></div>
+</article>
+<article class="pj reveal flip" id="entropy-web" aria-labelledby="entropy-web-h">
+  <div class="pj-num" aria-hidden="true"><b>06</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">🌐</span><p class="pj-date">🔑</p></div>
+    <h3 id="entropy-web-h">EntroPy Password Generator · Web</h3>
+    <p class="pj-lede">Todo o poder do EntroPy no seu navegador — 20 modos prontos e medidor de entropia ao vivo, em qualquer aparelho.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>JavaScript</li><li>Web responsiva</li><li>No próprio navegador</li><li>Proton e NIST</li><li>GitHub Pages</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://entropy.gerivan.me/entropyweb.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🌍</span>Demo ao vivo</a><a class="btn btn-ghost" href="https://entropy.gerivan.me/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📚</span>Documentação interativa</a><a class="btn" href="https://github.com/gerivanc/entropy-password-web" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a></div>
+    <blockquote class="pj-quote"><p>&quot;Segurança de senhas de nível corporativo, agora no seu navegador. 🌐&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 06</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>🌐</b><i></i></div><p class="orb-k">Laboratório de Senhas e Frases-senha</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>Mode 20 · 128 characters · no ambiguous characters → 833.00 bits of entropy</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">EntroPy Password Generator · Web</p></div>
+</article>
+<article class="pj reveal" id="entropy-cli" aria-labelledby="entropy-cli-h">
+  <div class="pj-num" aria-hidden="true"><b>07</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">🔒</span><p class="pj-date">🔑</p></div>
+    <h3 id="entropy-cli-h">EntroPy Password Generator · CLI</h3>
+    <p class="pj-lede">Um gerador de senhas seguro e personalizável escrito em Python — direto do seu terminal Linux ou Windows.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>CLI</li><li>PyPI</li><li>Linux · Windows</li><li>Proton e NIST</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://pypi.org/project/entropy-password-generator/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📥</span>Instalar pelo PyPI</a><a class="btn btn-ghost" href="https://github.com/gerivanc/entropy-password-generator/blob/main/GETTING_STARTED_WINDOWS.md" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📚</span>Guia para Windows</a><a class="btn" href="https://github.com/gerivanc/entropy-password-generator" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a><a class="btn btn-ghost" href="https://github.com/gerivanc/entropy-password-generator/blob/main/entropy_password_generator/password_generator.py" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💾</span>Ver o código</a></div>
+    <blockquote class="pj-quote"><p>&quot;Segurança não é só um recurso — é o alicerce. 🔒&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 07</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>🔒</b><i></i></div><p class="orb-k">Laboratório de Senhas e Frases-senha</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>$ pip install entropy-password-generator
+$ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">EntroPy Password Generator · CLI</p></div>
+</article>
+    </div>
+    <div class="orbit" id="orbit-ai"><p class="orbit-tag tag"><span>🧠 Órbita · Visualização de IA</span></p>
+<article class="pj reveal flip" id="neural-network" aria-labelledby="neural-network-h">
+  <div class="pj-num" aria-hidden="true"><b>08</b><span>/ 08</span></div>
+  <div class="pj-body">
+    <div class="pj-top"><span class="pj-ico" aria-hidden="true">🧠</span><p class="pj-date">🧠</p></div>
+    <h3 id="neural-network-h">Transformers &amp; Cyber Neural Network</h3>
+    <p class="pj-lede">Veja a inteligência nascer — dois visualizadores interativos que transformam redes neurais em algo que você pode ver, tocar e treinar.</p>
+    <ul class="chips" aria-label="Tecnologias"><li>JavaScript</li><li>TensorFlow.js</li><li>WebGL 2.0</li><li>Educação em IA</li><li>Sem instalação</li></ul>
+    <div class="pj-btns"><a class="btn" href="https://transformers.gerivan.me/transformers.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🧠</span>Demo · Transformers</a><a class="btn btn-ghost" href="https://transformers.gerivan.me/neural.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🤖</span>Demo · Cyber Neural</a><a class="btn" href="https://transformers.gerivan.me/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📚</span>Documentação interativa</a><a class="btn btn-ghost" href="https://github.com/gerivanc/transformers" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📦</span>Repositório</a></div>
+    <blockquote class="pj-quote"><p>&quot;Visualizar redes neurais não é só entender a IA — é ver a inteligência nascer. 🧠&quot;</p></blockquote>
+  </div>
+  <div class="pj-hud"><div class="frame hud-frame"><span class="hud-lbl" aria-hidden="true">Telemetria da órbita · 08</span>
+    <div class="hud-orb"><div class="orb" aria-hidden="true"><b>🧠</b><i></i></div><p class="orb-k">Visualização de IA</p>
+    <figure class="glance"><figcaption>⌨️ Num relance</figcaption><pre><code>Attention(Q, K, V) = softmax( Q·Kᵀ / √dₖ ) · V</code></pre></figure></div></div>
+    <p class="vlabel" aria-hidden="true">Transformers &amp; Cyber Neural Network</p></div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="sec reveal" id="terminal" aria-labelledby="term-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>SHELL</span><span>SHELL</span><span>SHELL</span></div><p class="tag "><span>Sessão de terminal</span></p><h2 class="sec-title" id="term-title">Sessão de telemetria [structura@orbit:~]</h2></header>
+    <div class="frame term"><div class="term-bar"><i></i><i></i><i></i><span>structura@orbit:~</span></div><pre class="term-out" data-cmds="[&quot;gh repo list structura01&quot;, &quot;# structura  ·  public  ·  Pages: main /docs&quot;, &quot;gh repo list gerivanc --limit 9&quot;, &quot;git clone https://github.com/structura01/structura&quot;, &quot;cd structura &amp;&amp; tree -L 2&quot;, &quot;curl -sI https://url-status.gerivan.me | grep -i strict&quot;, &quot;# strict-transport-security: max-age=31536000&quot;, &quot;dig +short TXT _dmarc.gerivan.me&quot;, &quot;# \&quot;v=DMARC1; p=reject; ...\&quot;&quot;, &quot;pip install entropy-password-generator&quot;, &quot;entropy-password-generator --mode 20&quot;, &quot;# Entropy: 833.00 bits&quot;]"><span class="t-p">┌──(structura㉿orbit)-[~]</span>
+<span class="t-p">└─$</span> gh repo view structura01/structura --json name,url
+{ "name": "structura", "url": "https://github.com/structura01/structura" }
+<span class="t-p">┌──(structura㉿orbit)-[~/structura]</span>
+<span class="t-p">└─$</span> ls -la
+total 32
+<span class="t-perm">drwxr-xr-x</span>  1 user user   4096 Dec  5  2026 <span class="t-dir">assets</span>
+<span class="t-perm">drwxr-xr-x</span>  1 user user   4096 Dec  6  2026 <span class="t-dir">docs</span>
+<span class="t-perm">drwxr-xr-x</span>  1 user user   4096 Dec  5  2026 <span class="t-dir">extras</span>
+<span class="t-perm">-rw-r--r--</span>  1 user user   6076 Dec  5  2026 <span class="t-file">README.md</span>
+<span class="t-p">┌──(structura㉿orbit)-[~/structura]</span>
+<span class="t-p">└─$</span> <span id="termType"></span><span class="caret"></span></pre></div>
+  </div>
+</section>
+
+<section class="sec reveal" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>CONECTAR</span><span>CONECTAR</span><span>CONECTAR</span></div><p class="tag "><span>Contato</span></p><h2 class="sec-title" id="contact-title">Abra um canal</h2><p class="sec-intro">Ideias, problemas ou colaborações? O núcleo do sistema vive no @gerivanc.</p></header>
+    <div class="contact-grid">
+      <div class="frame c-card"><h3>Canais</h3><ul class="c-list"><li><span class="ci-ico" aria-hidden="true">🛰️</span><span class="ci-k">GitHub</span><span class="ci-v"><a href="https://github.com/structura01">github.com/structura01</a></span></li><li><span class="ci-ico" aria-hidden="true">🐙</span><span class="ci-k">Core</span><span class="ci-v"><a href="https://github.com/gerivanc">github.com/gerivanc</a></span></li><li><span class="ci-ico" aria-hidden="true">📫</span><span class="ci-k">Email</span><span class="ci-v"><a href="mailto:ask@gerivan.me">ask@gerivan.me</a></span></li><li><span class="ci-ico" aria-hidden="true">🌍</span><span class="ci-k">Localização</span><span class="ci-v">Brasil</span></li></ul>
+        <button type="button" class="btn btn-sm btn-ghost" id="copyMail" data-mail="ask@gerivan.me" data-ok="Copiado!">📋 Copiar e-mail</button></div>
+      <div class="frame c-card"><h3>O que orbita aqui</h3><ul class="hl"><li>🧱 Modelos e convenções de repositórios</li><li>🔒 Ferramentas e estudos com segurança em primeiro lugar</li><li>🌐 Código aberto, documentado em PT e EN</li></ul></div>
+    </div>
+    <div class="pj-btns center"><a class="btn" href="mailto:ask@gerivan.me">📧 Enviar e-mail</a><a class="btn btn-ghost" href="https://github.com/gerivanc" target="_blank" rel="noopener noreferrer">🐙 Núcleo · @gerivanc</a><a class="btn btn-ghost" href="https://github.com/gerivanc?tab=repositories" target="_blank" rel="noopener noreferrer">📦 Repositórios</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-quote">“Estrutura é o que fica quando o hype vai embora.”</p>
+    <div class="foot-grid">
+      <div><h2 class="foot-h">Idiomas</h2><ul class="foot-lang"><li><span aria-current="page">🇧🇷 Português — você está aqui!</span></li><li><a href="index.html" hreflang="en">🇺🇸 English version</a></li></ul></div>
+      <div><h2 class="foot-h">Licença</h2><p>Conteúdo licenciado sob a <a href="https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md">Licença MIT</a>.</p><h2 class="foot-h">Ecossistema</h2><p><a href="https://gerivan.me/">gerivan.me</a> · <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://github.com/structura01">@structura01</a></p></div>
+      <nav aria-label="Legal"><ul class="foot-legal"><li><a href="https://gerivan.me/privacy.html?lang=pt">🔒 Política de Privacidade</a></li><li><a href="https://gerivan.me/terms.html?lang=pt">📄 Termos de Uso</a></li><li><a href="https://url-status.gerivan.me/">🟢 Status do site ↗</a></li><li><a href="https://github.com/structura01/structura">💾 Código-fonte</a></li></ul></nav>
+    </div>
+    <p class="foot-motto">🛰️ STRUCTURA · satélite do @gerivanc</p>
+    <p class="foot-copy">© <span id="year">2026</span> STRUCTURA · Gerivan Costa dos Santos · Todos os direitos reservados</p>
+    <p class="foot-keys"><kbd>T</kbd> tema · <kbd>L</kbd> idioma · <kbd>A</kbd> opções de exibição · <kbd>Home</kbd> topo</p>
+  </div>
+  <a class="totop" href="#top" aria-label="Voltar ao topo">︿</a>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+</footer>
+</body>
+</html>

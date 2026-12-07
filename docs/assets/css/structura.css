@@ -1,0 +1,17 @@
+/* STRUCTURA additions on top of the gerivan.me design system */
+.brand svg .b-g { stroke-linejoin: miter; }
+.hud-orb { display: grid; place-items: center; gap: 1.2rem; width: 100%; text-align: center; }
+.hud-orb .orb { position: relative; width: 170px; height: 170px; display: grid; place-items: center; }
+.hud-orb .orb::before, .hud-orb .orb::after { content: ""; position: absolute; inset: 0; border: 1px dashed var(--line); border-radius: 50%; }
+.hud-orb .orb::after { inset: 22px; border-style: solid; border-color: var(--line-soft); }
+.hud-orb .orb b { font-size: 4rem; filter: drop-shadow(0 0 16px rgba(62, 230, 255, .45)); }
+.hud-orb .orb i { position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--c); box-shadow: 0 0 12px var(--c); transform-origin: 5px 90px; }
+[data-motion="on"] .hud-orb .orb i { animation: orb-spin 9s linear infinite; }
+@keyframes orb-spin { to { transform: rotate(360deg); } }
+.hud-orb .glance { width: 100%; margin: 0; text-align: left; }
+.hud-orb .orb-k { font: .72rem var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-top: 2rem; }
+.pillars .frame { padding: 1.4rem 1.3rem; }
+.pillars h3 { font-family: var(--f-disp); font-size: 1rem; letter-spacing: .06em; color: var(--c); margin: .5rem 0 .6rem; }
+.pillars p { color: var(--mute); }
+.pillars .pi { font-size: 1.8rem; }
