@@ -66,7 +66,7 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 |:--:|---|---|---|---|---|
 | 🛰️ | **[DOMAIN X-RAY · url-status](https://gerivan.me/#domain-xray)** | A personal satellite that X-rays any domain and grades its security from A+ to F. | JavaScript · GitHub Actions | [Live](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
 | 🔐 | **[MTA-STS · gerivan.me](https://gerivan.me/#mta-sts)** | The invisible gatekeeper that forces every email to @gerivan.me through an encrypted tunnel. | RFC 8461 · RFC 8460 | [Live](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
-| 👁️ | **[TXT.MAG](https://gerivan.me/#txt-mag)** 🆕 | The X-ray for invisible text: reveals hidden prompts, Trojan Source and homoglyphs — and signs your texts invisibly. | Python · JavaScript · PWA | [Live](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
+| 👁️ | **[TXT.MAG](https://gerivan.me/#txt-mag)** 🆕 | The X-ray for invisible text: reveals hidden prompts, Trojan Source and homoglyphs — and signs your texts invisibly. v1.0.6 also flags extraction loss (U+FFFD) from PDFs. | Python · JavaScript · PWA | [Live](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
 
 ### 🔑 Orbit · Password & Passphrase Lab
 
@@ -166,7 +166,7 @@ Content licensed under the **MIT License**. Fonts in `docs/fonts/` are distribut
 | 📅 Produtividade | **Salve aí na sua Agenda** | Do “marca aí” falado ao Google Agenda em segundos, numa folhinha de parede ao vivo. | [No ar](https://salveai.gerivan.me/) |
 | 🛡️ Defesa | **DOMAIN X-RAY · url-status** | Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F. | [No ar](https://url-status.gerivan.me/) |
 | 🛡️ Defesa | **MTA-STS · gerivan.me** | O porteiro invisível que obriga todo e-mail para @gerivan.me a passar por um túnel criptografado. | [No ar](https://mta-sts.gerivan.me/) |
-| 🛡️ Defesa | **TXT.MAG** 🆕 | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. | [No ar](https://txt-mag.gerivan.me/) |
+| 🛡️ Defesa | **TXT.MAG** 🆕 | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. A v1.0.6 também avisa de perda na extração (U+FFFD) em textos vindos de PDF. | [No ar](https://txt-mag.gerivan.me/) |
 | 🔑 Senhas | **XPhrase Generation v2.0.0** | Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal. | [No ar](https://xphrase.gerivan.me/xphrase.html) |
 | 🔑 Senhas | **DNAPass Password Generator** | Senhas inspiradas nas sequências de nucleotídeos do DNA, em C++ moderno — únicas como cada ser vivo. | [No ar](https://dnapass.gerivan.me/dnapass.html) |
 | 🔑 Senhas | **EntroPy Password Generator · Web** | O EntroPy no navegador: 20 modos prontos, tamanhos personalizados e medidor de entropia ao vivo. | [No ar](https://entropy.gerivan.me/entropyweb.html) |
