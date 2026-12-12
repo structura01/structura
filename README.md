@@ -28,7 +28,7 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 - [What is STRUCTURA?](#️-what-is-structura)
 - [The orbit — project map](#-the-orbit)
 - [The website](#-the-website)
-- [Repository layout](#-repository-layout)
+- [Repository layout](#️-repository-layout)
 - [Stack](#-stack)
 - [Contact & license](#-contact--license)
 
