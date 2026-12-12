@@ -17,7 +17,7 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 [![Visitors](https://komarev.com/ghpvc/?username=structura01&label=VISITORS&style=for-the-badge&color=3ee6ff&labelColor=0d1117)](https://structura01.github.io/structura/)
 [![Pages deploy](https://img.shields.io/github/deployments/structura01/structura/github-pages?label=pages&style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/structura01/structura/deployments)
 
-**[🌐 Visit the site](https://structura01.github.io/structura/)** · **[🇧🇷 Versão em português](#-versão-em-português)**
+**[🌐 Visit the site](https://structura01.github.io/structura/)** · **[🇧🇷 Leia em português](README.pt.md)**
 
 </div>
 
@@ -31,7 +31,6 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 - [Repository layout](#-repository-layout)
 - [Stack](#-stack)
 - [Contact & license](#-contact--license)
-- [Versão em português](#-versão-em-português)
 
 ---
 
@@ -58,7 +57,7 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 
 | | Project | What it delivers | Stack | Try it | Repo |
 |:--:|---|---|---|---|---|
-| 📅 | **[Salve aí na sua Agenda](https://gerivan.me/#salveai)** | From a spoken “marca aí” to Google Calendar in seconds, on a live wall-calendar sheet. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
+| 📅 | **[Salve aí na sua Agenda](https://gerivan.me/#salveai)** | From a spoken “marca aí” (“put it down”) to Google Calendar in seconds, on a live wall-calendar sheet. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
 | 💬 | **[ZapDirect](https://gerivan.me/#zapdirect)** 🆕 | From a phone number to a WhatsApp chat — without saving the contact. | JavaScript · PWA | [Live](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
 
 ### 🛡️ Orbit · Domain, Email & Text Defense
@@ -105,7 +104,8 @@ It shares the design system of [gerivan.me](https://gerivan.me) and follows the 
 
 ```text
 structura/
-├── README.md            ← you are here
+├── README.md            ← you are here (English)
+├── README.pt.md         ← Portuguese version
 ├── assets/              ← README artwork (orbit banner, logo)
 ├── docs/                ← GitHub Pages site
 │   ├── index.html       ← English page
@@ -142,48 +142,6 @@ structura/
 Ideas, issues or collaborations are welcome — open an [issue](https://github.com/structura01/structura/issues) or send an email.
 
 Content licensed under the **MIT License**. Fonts in `docs/fonts/` are distributed under the **SIL Open Font License** (license files included).
-
----
-
-## 🇧🇷 Versão em português
-
-### Estrutura primeiro. Código seguro sempre.
-
-**STRUCTURA** é a conta satélite de [@gerivanc](https://github.com/gerivanc). Ela orbita os projetos principais e cuida da *estrutura* em volta deles: como os repositórios nascem, são documentados, testados e mantidos seguros.
-
-| | Pilar | O que abrange |
-|:--:|---|---|
-| 🧱 | **Criação de repositórios** | Modelos, convenções e estruturas iniciais para novos projetos |
-| 🔐 | **Cibersegurança** | Geração de senhas, entropia, autenticação (2FA / FIDO2) e segurança de e-mail (SPF · DKIM · DMARC · ARC · BIMI) |
-| ⚙️ | **Automação e CI** | Workflows do GitHub Actions, empacotamento (PyPI), builds (CMake) e monitoramento 24/7 |
-| 📚 | **Conhecimento** | Material educativo que transforma conceitos complexos de segurança em ferramentas práticas |
-
-### 🌌 A órbita
-
-**10 projetos · 4 órbitas · 9 apps web no ar.**
-
-| Órbita | Projeto | O que entrega | Testar |
-|---|---|---|---|
-| 📅 Produtividade | **Salve aí na sua Agenda** | Do “marca aí” falado ao Google Agenda em segundos, numa folhinha de parede ao vivo. | [No ar](https://salveai.gerivan.me/) |
-| 📅 Produtividade | **ZapDirect** 🆕 | Do número ao WhatsApp — sem salvar o contato na agenda. | [No ar](https://zap.gerivan.me/) |
-| 🛡️ Defesa | **DOMAIN X-RAY · url-status** | Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F. | [No ar](https://url-status.gerivan.me/) |
-| 🛡️ Defesa | **MTA-STS · gerivan.me** | O porteiro invisível que obriga todo e-mail para @gerivan.me a passar por um túnel criptografado. | [No ar](https://mta-sts.gerivan.me/) |
-| 🛡️ Defesa | **TXT.MAG** | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. A v1.0.6 também avisa de perda na extração (U+FFFD) em textos vindos de PDF. | [No ar](https://txt-mag.gerivan.me/) |
-| 🔑 Senhas | **XPhrase Generation v2.0.0** | Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal. | [No ar](https://xphrase.gerivan.me/xphrase.html) |
-| 🔑 Senhas | **DNAPass Password Generator** | Senhas inspiradas nas sequências de nucleotídeos do DNA, em C++ moderno — únicas como cada ser vivo. | [No ar](https://dnapass.gerivan.me/dnapass.html) |
-| 🔑 Senhas | **EntroPy Password Generator · Web** | O EntroPy no navegador: 20 modos prontos, tamanhos personalizados e medidor de entropia ao vivo. | [No ar](https://entropy.gerivan.me/entropyweb.html) |
-| 🔑 Senhas | **EntroPy Password Generator · CLI** | O projeto que começou tudo: um gerador de senhas seguro e personalizável em Python, para o terminal. | [PyPI](https://pypi.org/project/entropy-password-generator/) |
-| 🧠 IA | **Transformers & Cyber Neural Network** | Dois visualizadores interativos para ver uma rede neural aprender, ao vivo no navegador. | [No ar](https://transformers.gerivan.me/) |
-
-Os repositórios de cada projeto estão no mapa em inglês, acima.
-
-### 🌐 O site
-
-**[structura01.github.io/structura/index-pt.html](https://structura01.github.io/structura/index-pt.html)**: publicado pelo GitHub Pages a partir da pasta `docs/` da branch `main`. Usa o mesmo sistema visual do [gerivan.me](https://gerivan.me): CSP rígida, fontes hospedadas no próprio site, nenhum rastreador ou cookie, e opções de acessibilidade (tamanho do texto, alto contraste, tema claro/escuro e animações desligáveis).
-
-### 📬 Contato
-
-[ask@gerivan.me](mailto:ask@gerivan.me) · [@gerivanc](https://github.com/gerivanc) · [@structura01](https://github.com/structura01). Conteúdo sob a **Licença MIT**.
 
 ---
 
