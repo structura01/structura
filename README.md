@@ -51,14 +51,15 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 
 ## 🌌 The orbit
 
-**10 projects · 4 orbits · 9 live web apps.** Every project has a live version and an open repository.
+**11 projects · 4 orbits · 10 live web apps.** Every project has a live version and an open repository.
 
 ### 📅 Orbit · Everyday Productivity
 
 | | Project | What it delivers | Stack | Try it | Repo |
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](https://gerivan.me/#salveai)** | From a spoken “marca aí” (“put it down”) to Google Calendar in seconds, on a live wall-calendar sheet. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
-| 💬 | **[ZapDirect](https://gerivan.me/#zapdirect)** 🆕 | From a phone number to a WhatsApp chat — without saving the contact. | JavaScript · PWA | [Live](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
+| 💬 | **[ZapDirect](https://gerivan.me/#zapdirect)** | From a phone number to a WhatsApp chat — without saving the contact. | JavaScript · PWA | [Live](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
+| 🧮 | **[CalcDirect](https://gerivan.me/#calcdirect)** 🆕 | The phone calculator with zero ads — standard and scientific, even offline. | JavaScript · PWA | [Live](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 
 ### 🛡️ Orbit · Domain, Email & Text Defense
 

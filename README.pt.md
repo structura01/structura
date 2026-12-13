@@ -51,14 +51,15 @@ Um ecossistema estruturado em órbita do [**@gerivanc**](https://github.com/geri
 
 ## 🌌 A órbita
 
-**10 projetos · 4 órbitas · 9 apps web no ar.** Todo projeto tem uma versão no ar e um repositório aberto.
+**11 projetos · 4 órbitas · 10 apps web no ar.** Todo projeto tem uma versão no ar e um repositório aberto.
 
 ### 📅 Órbita · Produtividade no Dia a Dia
 
 | | Projeto | O que entrega | Tecnologias | Testar | Repositório |
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](https://gerivan.me/index-pt.html#salveai)** | Do “marca aí” falado ao Google Agenda em segundos, numa folhinha de parede ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [No ar](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
-| 💬 | **[ZapDirect](https://gerivan.me/index-pt.html#zapdirect)** 🆕 | Do número ao WhatsApp — sem salvar o contato na agenda. | JavaScript · PWA | [No ar](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
+| 💬 | **[ZapDirect](https://gerivan.me/index-pt.html#zapdirect)** | Do número ao WhatsApp — sem salvar o contato na agenda. | JavaScript · PWA | [No ar](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
+| 🧮 | **[CalcDirect](https://gerivan.me/index-pt.html#calcdirect)** 🆕 | A calculadora do celular sem anúncios — padrão e científica, até offline. | JavaScript · PWA | [No ar](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 
 ### 🛡️ Órbita · Defesa de Domínio, E-mail e Texto
 
