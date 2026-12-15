@@ -711,3 +711,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 .tb-in.tb-nonav .tb-nav { display: none; }
 .tb-in.tb-nonav .tb-act { margin-left: auto; }
 .tb-in.tb-noviews .tb-views { display: none; }
+
+/* Desktop: mesmo visual do zoom de 80% do navegador: coluna de 992 px na tela, bordas laterais maiores e leitura mais confortável.
+   Só em telas a partir de 1200 px; celular e tablet não mudam. O botão "Aa" continua aumentando o texto. */
+@media (min-width: 1200px) { html { zoom: .8; } }
