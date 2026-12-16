@@ -86,6 +86,7 @@
   /* ---------------------------------------------------------------- boot sequence (once per session) */
   (function boot() {
     var el = $('#boot');
+    R.classList.remove('boot-pending'); /* set by prefs.js in <head>; #boot.on takes over from here */
     if (!el || !moving() || sstore('boot') === '1') return;
     sstore('boot', '1');
     var lines = json(el, 'data-lines'), log = $('#bootLog'), timers = [], done = false;

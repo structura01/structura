@@ -8,5 +8,11 @@
   var contrast = g('contrast'); if (contrast !== 'normal' && contrast !== 'high') contrast = mq('(prefers-contrast: more)') ? 'high' : 'normal';
   d.setAttribute('data-theme', theme); d.setAttribute('data-fs', fs); d.setAttribute('data-motion', motion); d.setAttribute('data-contrast', contrast);
   d.className = d.className.replace(/\bno-js\b/, 'js');
+  /* Boot screen: decide before first paint, so the page never flashes before the intro covers it. site.js clears this class. */
+  var booted = null; try { booted = sessionStorage.getItem('gm-boot'); } catch (e) {}
+  if (motion === 'on' && booted !== '1') {
+    d.className += ' boot-pending';
+    setTimeout(function () { d.className = d.className.replace(/\s*\bboot-pending\b/g, ''); }, 8000); /* fail-safe if site.js never runs */
+  }
   if (theme === 'light') { var tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.setAttribute('content', '#eef5f8'); }
 })();
