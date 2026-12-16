@@ -144,6 +144,78 @@
     else if (k === 'l') { var l = $('.lang'); if (l) location.href = l.href; }
   });
 
+  /* ---------------------------------------------------------------- galaxy orbit (background)
+     A spiral galaxy is rendered ONCE to an offscreen sprite; each frame only rotates/blits it.
+     Motion: a slow, steady orbit, interrupted every 7–13 s by a short jolt (≈0.7 s) that whips
+     the disc forward and nudges it off-centre, then settles back to the smooth orbit.
+     Only the background moves (never the content); animations off = one static frame. */
+  var gx = $('#galaxy');
+  if (gx && gx.getContext) {
+    var GS = 1024, gSprite = D.createElement('canvas'); gSprite.width = gSprite.height = GS;
+    (function paintGalaxy() {
+      var g = gSprite.getContext('2d'), c0 = GS / 2, rMax = GS * .48, i, k, ARMS = 4, WIND = 2.1;
+      function gauss() { return (Math.random() + Math.random() + Math.random() - 1.5) / 1.5; }
+      function armAngle(arm, r) { return arm * 6.283 / ARMS + Math.log(r / (rMax * .05)) * WIND; }
+      function blob(x, y, rad, rgba) { var gr = g.createRadialGradient(x, y, 0, x, y, rad); gr.addColorStop(0, rgba); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2); }
+      g.globalCompositeOperation = 'lighter';
+      /* diffuse disc light */
+      blob(c0, c0, rMax, 'rgba(110,130,180,.30)');
+      blob(c0, c0, rMax * .6, 'rgba(150,150,170,.14)');
+      /* nebular clouds strung along the arms (flocculent look) */
+      for (i = 0; i < 520; i++) {
+        var t = .12 + Math.pow(Math.random(), .8) * .85, r = t * rMax, arm = i % ARMS, a = armAngle(arm, r) + gauss() * .28;
+        var x = c0 + Math.cos(a) * r, y = c0 + Math.sin(a) * r, warm = Math.max(0, 1 - t * 1.6);
+        blob(x, y, rMax * (.03 + Math.random() * .05), 'rgba(' + Math.round(150 + 90 * warm) + ',' + Math.round(165 + 45 * warm) + ',' + Math.round(220 - 80 * warm) + ',.10)');
+      }
+      /* stars */
+      for (i = 0; i < 16000; i++) {
+        var t2 = Math.pow(Math.random(), .85), r2 = (.03 + t2 * .97) * rMax, arm2 = i % ARMS;
+        var onArm = Math.random() < .78, a2 = onArm ? armAngle(arm2, r2) + gauss() * (.22 + (1 - t2) * .45) : Math.random() * 6.283;
+        var x2 = c0 + Math.cos(a2) * r2, y2 = c0 + Math.sin(a2) * r2, warm2 = Math.max(0, 1 - t2 * 1.8), pick = Math.random(), col;
+        if (pick < .03) col = '62,230,255'; else if (pick < .042) col = '255,43,214';
+        else col = Math.round(175 + 80 * warm2) + ',' + Math.round(195 + 35 * warm2) + ',' + Math.round(255 - 95 * warm2);
+        g.fillStyle = 'rgba(' + col + ',' + ((onArm ? .25 : .12) + Math.random() * .5) * (1 - t2 * .5) + ')';
+        var sz = Math.random() < .05 ? 2.6 : 1.3; g.fillRect(x2, y2, sz, sz);
+      }
+      /* dust lanes on the inner edge of each arm */
+      g.globalCompositeOperation = 'source-atop';
+      for (k = 0; k < 2600; k++) {
+        var t3 = .1 + Math.random() * .8, r3 = t3 * rMax, a3 = armAngle(k % ARMS, r3) - .3 + gauss() * .12;
+        g.fillStyle = 'rgba(20,12,8,.16)'; g.beginPath(); g.arc(c0 + Math.cos(a3) * r3, c0 + Math.sin(a3) * r3, 2 + Math.random() * 7, 0, 6.283); g.fill();
+      }
+      g.globalCompositeOperation = 'lighter';
+      blob(c0, c0, rMax * .28, 'rgba(255,225,180,.16)');
+      blob(c0, c0, rMax * .08, 'rgba(255,245,225,.16)');
+    })();
+    var gxs = fitCanvas(gx, innerWidth, innerHeight), gAng = rnd(0, 6.283), gNext = rnd(5000, 9000), gJolt = null, gClock = 0;
+    var SPIN = 6.283 / 240000; /* one turn every 4 min */
+    function ease4(p) { return 1 - Math.pow(1 - p, 4); }
+    var drawGalaxy = function (dt, still) {
+      if (!dark()) return;
+      var c = gxs.ctx, w = gxs.w, h = gxs.h, extra = 0, ox = 0, oy = 0, sc = 1;
+      if (!still) {
+        gClock += dt; gAng += SPIN * dt;
+        if (!gJolt && gClock >= gNext) gJolt = { t: 0, dur: rnd(600, 800), amp: rnd(.28, .45) * (Math.random() < .2 ? -1 : 1), dir: rnd(0, 6.283) };
+        if (gJolt) {
+          gJolt.t += dt; var p = Math.min(1, gJolt.t / gJolt.dur), damp = Math.pow(1 - p, 2), wob = Math.sin(p * Math.PI * 3) * damp;
+          extra = gJolt.amp * ease4(p);
+          ox = Math.cos(gJolt.dir) * wob * w * .018; oy = Math.sin(gJolt.dir) * wob * h * .018;
+          sc = 1 + .04 * Math.sin(p * Math.PI) * (1 - p);
+          if (p >= 1) { gAng += gJolt.amp; extra = 0; gJolt = null; gClock = 0; gNext = rnd(7000, 13000); }
+        }
+      }
+      var size = Math.max(w, h) * 1.05 * sc;
+      c.clearRect(0, 0, w, h); c.save();
+      c.translate(w * .62 + ox, h * .42 + oy); c.rotate(-.42); c.scale(1, .52); c.rotate(gAng + extra);
+      c.drawImage(gSprite, -size / 2, -size / 2, size, size);
+      c.restore();
+    };
+    addLoop(D.body, drawGalaxy);
+    addEventListener('resize', function () { gxs = fitCanvas(gx, innerWidth, innerHeight); drawGalaxy(0, true); });
+    var gObs = new MutationObserver(function () { if (!dark()) gxs.ctx.clearRect(0, 0, gxs.w, gxs.h); else drawGalaxy(0, true); });
+    gObs.observe(R, { attributes: true, attributeFilter: ['data-theme'] });
+  }
+
   /* ---------------------------------------------------------------- ambient constellation */
   var fx = $('#fx'), pts = [];
   function seedPts(w, h) { pts = []; var n = Math.min(80, Math.floor(w * h / 24000)); for (var i = 0; i < n; i++) pts.push({ x: Math.random() * w, y: Math.random() * h, vx: rnd(-.18, .18), vy: rnd(-.18, .18) }); }
