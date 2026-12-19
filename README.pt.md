@@ -111,6 +111,8 @@ structura/
 ├── docs/                ← site do GitHub Pages
 │   ├── index.html       ← página em inglês
 │   ├── index-pt.html    ← página em português
+│   ├── about.html       ← página Sobre (inglês)
+│   ├── about-pt.html    ← página Sobre (português)
 │   ├── assets/          ← CSS, JS, favicons, imagem Open Graph
 │   └── fonts/           ← fontes hospedadas + licenças (OFL)
 └── extras/              ← material de marca (bio do GitHub, avatar, prévias)
