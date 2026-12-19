@@ -150,4 +150,6 @@ Content licensed under the **MIT License**. Fonts in `docs/fonts/` are distribut
 
 <div align="center">
 <sub>🛰️ STRUCTURA · orbiting <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://gerivan.me">gerivan.me</a> · <a href="https://structura01.github.io/structura/">structura01.github.io/structura</a></sub>
+<br>
+<sub>© 2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · ALL RIGHTS RESERVED</sub>
 </div>
