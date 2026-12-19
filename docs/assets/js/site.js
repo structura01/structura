@@ -44,6 +44,24 @@
   if (D.fonts && D.fonts.ready) D.fonts.ready.then(fitTopbar);
   var tbImg = $('.tb-views img'); if (tbImg && !tbImg.complete) tbImg.addEventListener('load', fitTopbar);
 
+  /* ---------------------------------------------------------------- top bar menu (mobile / narrow)
+     The hamburger shows (CSS) whenever the inline nav is hidden; it opens the same nav as a drop-down. */
+  var topbar = $('.topbar'), menuBtn = $('#menuBtn'), tbNav = $('#tbNav');
+  function menuOpen() { return !!topbar && topbar.classList.contains('menu-open'); }
+  function setMenu(open, focusFirst) {
+    if (!topbar || !menuBtn) return;
+    topbar.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    if (open && focusFirst) { var first = $('a', tbNav); if (first) first.focus(); }
+  }
+  if (menuBtn && tbNav) {
+    menuBtn.addEventListener('click', function (e) { setMenu(!menuOpen(), e.detail === 0); });
+    tbNav.addEventListener('click', function (e) { if (menuOpen() && e.target.closest('a')) setMenu(false); });
+    D.addEventListener('click', function (e) { if (menuOpen() && !tbNav.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false); });
+    D.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menuOpen()) { setMenu(false); menuBtn.focus(); } });
+    addEventListener('resize', function () { if (menuOpen() && getComputedStyle(menuBtn).display === 'none') setMenu(false); });
+  }
+
   /* ---------------------------------------------------------------- toast */
   var toastT;
   function toast(msg) {

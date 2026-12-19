@@ -33,3 +33,26 @@
 .ab-std { margin-top: 2rem; }
 [data-theme="light"] .ab-lv { background: #fff; box-shadow: none; }
 @media (max-width: 560px) { .ab-layers > li { grid-template-columns: 2.8rem 1fr; } .ab-ico { display: none; } .ab-layers::before { left: 2.4rem; } }
+/* Mobile / narrow top-bar menu: the hamburger appears whenever the inline nav is hidden
+   (≤1080px, text size A+/A++ under 1600px, or when the bar is too full: .tb-nonav) and opens the
+   same nav as a full-width drop-down under the bar. */
+.tb-menu { display: none; }
+@media (max-width: 1080px) { .tb-menu { display: inline-grid; } }
+@media (max-width: 1600px) { [data-fs="2"] .tb-menu, [data-fs="3"] .tb-menu { display: inline-grid; } }
+.tb-in.tb-nonav .tb-menu { display: inline-grid; }
+.mn-i, .mn-i::before, .mn-i::after { display: block; width: 20px; height: 2.5px; background: currentColor; transition: transform .2s, opacity .2s; }
+.mn-i { position: relative; }
+.mn-i::before, .mn-i::after { content: ""; position: absolute; left: 0; }
+.mn-i::before { top: -7px; }
+.mn-i::after { top: 7px; }
+.tb-menu[aria-expanded="true"] { background: rgba(62, 230, 255, .12); border-color: var(--c); }
+.tb-menu[aria-expanded="true"] .mn-i { background: transparent; }
+.tb-menu[aria-expanded="true"] .mn-i::before { transform: translateY(7px) rotate(45deg); }
+.tb-menu[aria-expanded="true"] .mn-i::after { transform: translateY(-7px) rotate(-45deg); }
+.topbar.menu-open .tb-in .tb-nav { display: block; position: absolute; top: 100%; left: 0; right: 0; margin: 0; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 18px 40px rgba(0, 0, 0, .55); max-height: calc(100vh - var(--hdr)); max-height: calc(100dvh - var(--hdr)); overflow-y: auto; overscroll-behavior: contain; }
+.topbar.menu-open .tb-in .tb-nav ul { display: flex; flex-direction: column; gap: 0; width: min(1440px, 100% - 2.5rem); margin-inline: auto; padding: .4rem 0 .9rem; }
+.topbar.menu-open .tb-in .tb-nav a { display: flex; align-items: center; min-height: 52px; padding: .9rem .3rem; font-size: .95rem; letter-spacing: .12em; color: var(--text); border-bottom: 1px solid var(--line-soft); }
+.topbar.menu-open .tb-in .tb-nav li:last-child a { border-bottom: 0; }
+.topbar.menu-open .tb-in .tb-nav a::after { left: .3rem; right: auto; width: 2.5rem; bottom: .45rem; }
+.topbar.menu-open .tb-in .tb-nav a:hover, .topbar.menu-open .tb-in .tb-nav a:focus-visible { color: var(--c); background: rgba(62, 230, 255, .06); }
+@media (max-width: 400px) { .topbar .tb-in { gap: .6rem; } .topbar .tb-act { gap: .35rem; } }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Strict CSP: external files only (no inline script/style), self-hosted fonts — same design system as gerivan.me -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://img.shields.io https://komarev.com; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://img.shields.io https://komarev.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#000000">
@@ -26,15 +26,18 @@
 <meta name="twitter:title" content="Sobre a STRUCTURA — a estrutura por trás do @gerivanc">
 <meta name="twitter:description" content="Quem está por trás da STRUCTURA: Gerivan Costa dos Santos (@gerivanc), bibliotecário, gestor de projetos e construtor de segurança, o cérebro do ecossistema gerivan.me.">
 <meta name="twitter:image" content="https://structura01.github.io/structura/assets/og-image.png">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/favicon-192.png">
+<link rel="icon" href="favicon.ico?v=36485e3ca3" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=7f08b6dcd5">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=27b6dda12e">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=12fa2ece1a">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=46d9b3363c">
+<link rel="manifest" href="site.webmanifest?v=06464bee5a">
 <link rel="preload" href="fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css?v=70888c4553">
-<link rel="stylesheet" href="assets/css/structura.css?v=59dd2a9292">
+<link rel="stylesheet" href="assets/css/structura.css?v=a7d6244c1f">
 <script src="assets/js/prefs.js?v=77c9027f88"></script>
-<script src="assets/js/site.js?v=805076b286" defer></script>
+<script src="assets/js/site.js?v=451d27f911" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://structura01.github.io/structura/", "name": "STRUCTURA", "inLanguage": ["en", "pt-BR"], "author": {"@type": "Person", "name": "Gerivan Costa dos Santos", "url": "https://gerivan.me/", "sameAs": ["https://github.com/gerivanc", "https://github.com/structura01"]}}</script>
 </head>
 <body>
@@ -54,11 +57,12 @@
   <div class="wrap tb-in">
     <a class="brand" href="index-pt.html" aria-label="STRUCTURA"><svg viewBox="0 0 512 512" aria-hidden="true"><path class="b-f" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="b-g" d="M362 168L334 144H188L148 184V220L188 256H324L364 292V328L324 368H150"/></svg><span>STRUCTURA<em>.01</em></span></a>
     <a class="tb-views" href="https://github.com/structura01" target="_blank" rel="noopener noreferrer" title="Contador de visitantes"><img src="https://komarev.com/ghpvc/?username=structura01&amp;label=VISITORS&amp;style=for-the-badge&amp;color=3ee6ff&amp;labelColor=000000" alt="Contador de visitantes" decoding="async" width="184" height="28"></a>
-    <nav class="tb-nav" aria-label="Seções da página"><ul><li><a href="index-pt.html#welcome">Missão</a></li><li><a href="index-pt.html#projects">Projetos</a></li><li><a href="index-pt.html#terminal">Terminal</a></li><li><a href="index-pt.html#contact">Contato</a></li><li><a href="about-pt.html" aria-current="page">Sobre</a></li></ul></nav>
+    <nav class="tb-nav" id="tbNav" aria-label="Seções da página"><ul><li><a href="index-pt.html#welcome">Missão</a></li><li><a href="index-pt.html#projects">Projetos</a></li><li><a href="index-pt.html#terminal">Terminal</a></li><li><a href="index-pt.html#contact">Contato</a></li><li><a href="about-pt.html" aria-current="page">Sobre</a></li></ul></nav>
     <div class="tb-act">
       <a class="lang" href="about.html" hreflang="en" lang="en" title="English"><b>PT</b><span aria-hidden="true">/</span>EN<span class="sr"> — English</span></a>
       <button class="ibtn" id="a11yBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="a11y" title="Acessibilidade e opções de exibição"><span aria-hidden="true">Aa</span><span class="sr">Acessibilidade e opções de exibição</span></button>
       <button class="ibtn" id="themeBtn" type="button" title="Alternar tema claro / escuro"><span aria-hidden="true" class="th-i"></span><span class="sr">Alternar tema claro / escuro</span></button>
+      <button class="ibtn tb-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="tbNav" title="Menu"><span aria-hidden="true" class="mn-i"></span><span class="sr">Abrir / fechar o menu de navegação</span></button>
     </div>
   </div>
   <div class="prog" id="prog"></div>
