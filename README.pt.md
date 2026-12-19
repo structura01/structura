@@ -150,4 +150,6 @@ Conteúdo sob a **Licença MIT**. As fontes em `docs/fonts/` são distribuídas 
 
 <div align="center">
 <sub>🛰️ STRUCTURA · em órbita do <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://gerivan.me/index-pt.html">gerivan.me</a> · <a href="https://structura01.github.io/structura/index-pt.html">structura01.github.io/structura</a></sub>
+<br>
+<sub>© 2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · TODOS OS DIREITOS RESERVADOS</sub>
 </div>
