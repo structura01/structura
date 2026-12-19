@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Strict CSP: external files only (no inline script/style), self-hosted fonts — same design system as gerivan.me -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://img.shields.io https://komarev.com; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+<title>Sobre a STRUCTURA — a estrutura por trás do @gerivanc</title>
+<meta name="description" content="Quem está por trás da STRUCTURA: Gerivan Costa dos Santos (@gerivanc), bibliotecário, gestor de projetos e construtor de segurança, o cérebro do ecossistema gerivan.me.">
+<meta name="author" content="Gerivan Costa dos Santos">
+<link rel="canonical" href="https://structura01.github.io/structura/about-pt.html">
+<link rel="alternate" hreflang="en" href="https://structura01.github.io/structura/about.html">
+<link rel="alternate" hreflang="pt-BR" href="https://structura01.github.io/structura/about-pt.html">
+<link rel="alternate" hreflang="x-default" href="https://structura01.github.io/structura/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STRUCTURA">
+<meta property="og:url" content="https://structura01.github.io/structura/about-pt.html">
+<meta property="og:title" content="Sobre a STRUCTURA — a estrutura por trás do @gerivanc">
+<meta property="og:description" content="Quem está por trás da STRUCTURA: Gerivan Costa dos Santos (@gerivanc), bibliotecário, gestor de projetos e construtor de segurança, o cérebro do ecossistema gerivan.me.">
+<meta property="og:image" content="https://structura01.github.io/structura/assets/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sobre a STRUCTURA — a estrutura por trás do @gerivanc">
+<meta name="twitter:description" content="Quem está por trás da STRUCTURA: Gerivan Costa dos Santos (@gerivanc), bibliotecário, gestor de projetos e construtor de segurança, o cérebro do ecossistema gerivan.me.">
+<meta name="twitter:image" content="https://structura01.github.io/structura/assets/og-image.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/favicon-192.png">
+<link rel="preload" href="fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=70888c4553">
+<link rel="stylesheet" href="assets/css/structura.css?v=59dd2a9292">
+<script src="assets/js/prefs.js?v=77c9027f88"></script>
+<script src="assets/js/site.js?v=805076b286" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://structura01.github.io/structura/", "name": "STRUCTURA", "inLanguage": ["en", "pt-BR"], "author": {"@type": "Person", "name": "Gerivan Costa dos Santos", "url": "https://gerivan.me/", "sameAs": ["https://github.com/gerivanc", "https://github.com/structura01"]}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<canvas id="galaxy" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="scan" aria-hidden="true"></div>
+
+<div id="boot" aria-hidden="true" data-lines="[[&quot;[ 0.001 ] link      structura01 → @gerivanc ......&quot;, &quot; em órbita ✓&quot;], [&quot;[ 0.044 ] handshake TLS 1.3 · HSTS ..................&quot;, &quot; seguro ✓&quot;], [&quot;[ 0.090 ] scaffold  repos · modelos · convenções ...&quot;, &quot; pronto ✓&quot;], [&quot;[ 0.137 ] verify    SPF · DKIM · DMARC · MTA-STS ....&quot;, &quot; alinhado ✓&quot;], [&quot;[ 0.181 ] seed      CSPRNG entropy pool ..............&quot;, &quot; 833 bits ✓&quot;], [&quot;[ 0.222 ] auth      chave FIDO2 · 2FA ...............&quot;, &quot; ESTRUTURA ONLINE 🛰️&quot;]]">
+  <div class="door l"></div><div class="door r"></div><div class="seam"></div>
+  <div class="boot-in"><svg class="boot-g" viewBox="0 0 512 512"><path class="bg-frame" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="bg-g" d="M362 168L334 144H188L148 184V220L188 256H324L364 292V328L324 368H150"/></svg>
+  <pre id="bootLog"></pre></div>
+  <p class="boot-skip">clique ou aperte qualquer tecla para pular ›</p>
+</div>
+
+<header class="topbar">
+  <div class="wrap tb-in">
+    <a class="brand" href="index-pt.html" aria-label="STRUCTURA"><svg viewBox="0 0 512 512" aria-hidden="true"><path class="b-f" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="b-g" d="M362 168L334 144H188L148 184V220L188 256H324L364 292V328L324 368H150"/></svg><span>STRUCTURA<em>.01</em></span></a>
+    <a class="tb-views" href="https://github.com/structura01" target="_blank" rel="noopener noreferrer" title="Contador de visitantes"><img src="https://komarev.com/ghpvc/?username=structura01&amp;label=VISITORS&amp;style=for-the-badge&amp;color=3ee6ff&amp;labelColor=000000" alt="Contador de visitantes" decoding="async" width="184" height="28"></a>
+    <nav class="tb-nav" aria-label="Seções da página"><ul><li><a href="index-pt.html#welcome">Missão</a></li><li><a href="index-pt.html#projects">Projetos</a></li><li><a href="index-pt.html#terminal">Terminal</a></li><li><a href="index-pt.html#contact">Contato</a></li><li><a href="about-pt.html" aria-current="page">Sobre</a></li></ul></nav>
+    <div class="tb-act">
+      <a class="lang" href="about.html" hreflang="en" lang="en" title="English"><b>PT</b><span aria-hidden="true">/</span>EN<span class="sr"> — English</span></a>
+      <button class="ibtn" id="a11yBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="a11y" title="Acessibilidade e opções de exibição"><span aria-hidden="true">Aa</span><span class="sr">Acessibilidade e opções de exibição</span></button>
+      <button class="ibtn" id="themeBtn" type="button" title="Alternar tema claro / escuro"><span aria-hidden="true" class="th-i"></span><span class="sr">Alternar tema claro / escuro</span></button>
+    </div>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+
+<div class="a11y frame" id="a11y" role="dialog" aria-modal="false" aria-labelledby="a11yT" hidden>
+  <p class="a11y-t" id="a11yT">Exibição</p>
+  <div class="a11y-row"><span>Tamanho do texto</span><div class="seg" data-pref="fs"><button type="button" data-v="1">A</button><button type="button" data-v="2">A+</button><button type="button" data-v="3">A++</button></div></div>
+  <div class="a11y-row"><span>Animações</span><div class="seg" data-pref="motion"><button type="button" data-v="on">Ligadas</button><button type="button" data-v="off">Desligadas</button></div></div>
+  <div class="a11y-row"><span>Tema</span><div class="seg" data-pref="theme"><button type="button" data-v="dark">Escuro</button><button type="button" data-v="light">Claro</button></div></div>
+  <div class="a11y-row"><span>Contraste</span><div class="seg" data-pref="contrast"><button type="button" data-v="normal">Normal</button><button type="button" data-v="high">Alto</button></div></div>
+  <button type="button" class="btn btn-sm btn-ghost a11y-x" id="a11yX">Fechar</button>
+</div>
+
+<nav class="rail" aria-label="Seções da página"><a class="rail-up" href="#top" aria-label="Voltar ao topo">︿</a><ol><li><a href="#top" data-sec="top"><span class="rl">Sobre</span></a></li><li><a href="#welcome" data-sec="welcome"><span class="rl">O cérebro</span></a></li><li><a href="#spec" data-sec="spec"><span class="rl">Anatomia</span></a></li><li><a href="#skills" data-sec="skills"><span class="rl">Estrutura</span></a></li><li><a href="#timeline" data-sec="timeline"><span class="rl">Origem</span></a></li><li><a href="#terminal" data-sec="terminal"><span class="rl">Telemetria</span></a></li><li><a href="#contact" data-sec="contact"><span class="rl">Contato</span></a></li></ol></nav>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <canvas id="tunnel" aria-hidden="true"></canvas>
+  <div class="hero-words" aria-hidden="true"><span class="hw hw0">BIBLIOTECÁRIO</span><span class="hw hw1">PROJETOS</span><span class="hw hw2">ZERO TRUST</span><span class="hw hw3">O NÚCLEO</span><span class="hw hw4">METADADOS</span><span class="hw hw5">GERIVAN.ME</span></div>
+  <div class="hero-in wrap">
+    <h1 id="hero-h" class="hero-name"><span class="gl" data-t="SO">SO</span><span class="gl n2" data-t="BRE">BRE</span></h1>
+    <p class="hero-sub">Uma mente. Um método. Um ecossistema inteiro.</p>
+    <p class="hero-role">Todo repositório, todo subdomínio e cada linha do <b>gerivan.me</b> nascem no mesmo lugar: <b>@gerivanc</b>, Gerivan Costa dos Santos, o cérebro do ecossistema. A STRUCTURA é a estrutura com que ele pensa.</p>
+    <p class="typer" aria-hidden="true" data-phrases="[&quot;whoami → gerivanc. o núcleo do sistema.&quot;, &quot;bibliotecário de formação. construtor por escolha.&quot;, &quot;catalogar. planejar. entregar. proteger.&quot;, &quot;informação sem estrutura é apenas ruído.&quot;, &quot;um cérebro, onze projetos, quatro órbitas. 🧠&quot;]"><span class="tp-p">&gt;</span> <span id="typer">whoami → gerivanc. o núcleo do sistema.</span><span class="caret"></span></p>
+    <div class="hero-cta"><a class="btn btn-lg" href="#welcome">Conheça o cérebro <span aria-hidden="true">→</span></a><a class="btn btn-lg btn-ghost" href="https://gerivan.me/" target="_blank" rel="noopener noreferrer">gerivan.me ↗</a><a class="btn btn-lg btn-ghost" href="index-pt.html#projects">Voltar à órbita</a></div>
+    <ul class="hero-stats"><li><b class="count" data-to="13">13</b><span>+ anos estruturando informação</span></li><li><b class="count" data-to="11">11</b><span>projetos, um só autor</span></li><li><b class="count" data-to="4">4</b><span>órbitas em torno de um núcleo</span></li><li><b class="count" data-to="1">1</b><span>padrão para todos eles</span></li></ul>
+  </div>
+  <a class="cue" href="#welcome" aria-hidden="true" tabindex="-1"><span>scroll</span><i></i></a>
+</section>
+
+<section class="sec reveal" id="welcome" aria-labelledby="welcome-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>NÚCLEO</span><span>NÚCLEO</span><span>NÚCLEO</span></div><p class="tag "><span>Quem está por trás</span></p><h2 class="sec-title" id="welcome-title">O cérebro do ecossistema tem nome.</h2></header>
+    <div class="welcome-grid">
+      <blockquote class="big-quote frame"><p>“Antes de qualquer linha de código: onde isto vai morar, como alguém vai encontrar e quem pode mexer? Essa é a pergunta do bibliotecário, e ela abre todos os projetos desta órbita.”</p></blockquote>
+      <div class="prose"><p><strong>A STRUCTURA não é uma empresa nem uma equipe.</strong> É o nome de um jeito de pensar, e esse jeito de pensar pertence ao <a href="https://github.com/gerivanc" target="_blank" rel="noopener noreferrer"><strong>@gerivanc</strong></a>. Cada projeto desta órbita foi imaginado, planejado, escrito, documentado, protegido e publicado pela mesma pessoa.</p><p>Gerivan é <strong>bibliotecário</strong> (Biblioteconomia, UFMT), especialista em <strong>Gestão de Projetos</strong> (UCDB) e em <strong>Gestão Eletrônica de Documentos</strong> (USCS), com mais de <strong>13 anos</strong> coordenando bibliotecas, sistemas documentais e projetos de informação em Mato Grosso e Goiás. Essa formação é o segredo por trás do código: ele constrói software do jeito que se constrói uma boa biblioteca, para que nada se perca, tudo seja encontrado e só as pessoas certas entrem.</p><p>Hoje essa mesma disciplina move o <a href="https://gerivan.me/" target="_blank" rel="noopener noreferrer"><strong>gerivan.me</strong></a>, o centro do ecossistema, e seus satélites: laboratórios de senhas, defesas de e-mail, monitores de domínio, visualizadores de IA e ferramentas do dia a dia. A STRUCTURA é o satélite que deixa essa estrutura visível.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec reveal" id="spec" aria-labelledby="spec-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>MENTE</span><span>MENTE</span><span>MENTE</span></div><p class="tag "><span>Anatomia do cérebro</span></p><h2 class="sec-title" id="spec-title">Quatro disciplinas trabalhando como uma.</h2><p class="sec-intro">O ecossistema acompanha todo o ciclo de vida da informação, do momento em que ela nasce ao momento em que precisa ser defendida. Cada etapa vem de uma parte da carreira do Gerivan.</p></header>
+    <div class="pillars"><div class="frame"><span class="pi" aria-hidden="true">📚</span><h3>O bibliotecário · organizar</h3><p>Classificação, metadados e recuperação. Todo repositório tem a mesma anatomia, toda página tem o mesmo mapa, todo projeto tem lugar em uma órbita.</p></div><div class="frame"><span class="pi" aria-hidden="true">📊</span><h3>O gestor de projetos · entregar</h3><p>Escopo, marcos e pronto é pronto. Os projetos saem com demo ao vivo, repositório aberto e documentação em EN e PT.</p></div><div class="frame"><span class="pi" aria-hidden="true">⚙️</span><h3>O desenvolvedor · automatizar</h3><p>Python, C++, JavaScript e GitHub Actions transformam trabalho repetitivo em pipelines: builds, verificações, publicação agendada e monitoramento 24/7.</p></div><div class="frame"><span class="pi" aria-hidden="true">🛡️</span><h3>O profissional de segurança · proteger</h3><p>Senhas por CSPRNG, FIDO2 e 2FA, SPF · DKIM · DMARC · MTA-STS e CSP restrita. A proteção nasce no projeto, não é remendo.</p></div></div>
+    <h3 class="h3c ab-h">O ciclo de vida que todo projeto percorre</h3>
+    <ol class="flow ab-flow"><li><span>Criar</span></li><li><span>Catalogar</span></li><li><span>Planejar</span></li><li><span>Construir</span></li><li><span>Automatizar</span></li><li><span>Proteger</span></li><li><span>Publicar</span></li><li><span>Monitorar</span></li></ol>
+  </div>
+</section>
+
+<section class="sec reveal" id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>CAMADAS</span><span>CAMADAS</span><span>CAMADAS</span></div><p class="tag "><span>A estrutura</span></p><h2 class="sec-title" id="skills-title">Como o ecossistema está ligado.</h2><p class="sec-intro">Cinco camadas, uma direção: tudo sai do núcleo e tudo presta contas a ele.</p></header>
+    <ol class="ab-layers">
+      <li class="frame"><span class="ab-lv">L0</span><span class="ab-ico" aria-hidden="true">🧠</span><div><h3>O núcleo · @gerivanc</h3><p>Onde cada ideia vira repositório. Código-fonte, issues, versões e as decisões por trás delas vivem em <a href="https://github.com/gerivanc" target="_blank" rel="noopener noreferrer">github.com/gerivanc</a>.</p></div></li>
+      <li class="frame"><span class="ab-lv">L1</span><span class="ab-ico" aria-hidden="true">🌐</span><div><h3>O centro · gerivan.me</h3><p>A face pública do ecossistema. Apresenta cada projeto, a identidade do domínio e o design system compartilhado que a STRUCTURA também veste.</p></div></li>
+      <li class="frame"><span class="ab-lv">L2</span><span class="ab-ico" aria-hidden="true">🛰️</span><div><h3>O satélite · STRUCTURA</h3><p>Mapeia as órbitas, guarda as convenções, documenta o padrão e garante que todo projeto tenha a mesma aparência, leitura e comportamento.</p></div></li>
+      <li class="frame"><span class="ab-lv">L3</span><span class="ab-ico" aria-hidden="true">🚀</span><div><h3>Os apps · *.gerivan.me</h3><p>Dez web apps ao vivo em subdomínios próprios, de calc e zap a xphrase, dnapass, entropy, txt-mag e transformers. Cada um instalável e utilizável offline quando faz sentido.</p></div></li>
+      <li class="frame"><span class="ab-lv">L4</span><span class="ab-ico" aria-hidden="true">🔐</span><div><h3>O escudo · defesa em profundidade</h3><p>MTA-STS e TLS-RPT para e-mail, alinhamento DMARC, HSTS, CSP travada por hashes e um monitor de domínio 24/7 (url-status) vigiando toda a frota a cada 15 minutos.</p></div></li>
+    </ol>
+    <div class="skills-grid ab-std">
+      <div class="frame skills"><h3 class="h3c">O padrão STRUCTURA</h3><ul class="hl"><li><strong>Mesma anatomia:</strong> o que é, como funciona e um jeito de testar agora.</li><li><strong>Bilíngue por padrão:</strong> inglês e português do Brasil, lado a lado.</li><li><strong>CSP restrita:</strong> sem código inline, sem scripts de terceiros, fontes hospedadas no próprio site.</li><li><strong>Privado por projeto:</strong> sem rastreadores, sem cookies, sem analytics.</li><li><strong>Legível para todos:</strong> texto A / A+ / A++, alto contraste, temas claro e escuro, animações desligáveis e controle total pelo teclado.</li><li><strong>Mesma assinatura:</strong> um rodapé, um copyright e uma linha de órbita em todos os sites.</li></ul></div>
+      <div class="frame stack-box"><h3 class="h3c">A caixa de ferramentas do núcleo</h3><ul class="stack"><li data-c="#3ee6ff"><i></i>Python</li><li data-c="#ff2bd6"><i></i>C++ · CMake</li><li data-c="#f7df1e"><i></i>JavaScript</li><li data-c="#e34f26"><i></i>HTML · CSS</li><li data-c="#2bff9a"><i></i>GitHub Actions</li><li data-c="#8a5cff"><i></i>GitHub Pages</li><li data-c="#ff9f1c"><i></i>Cloudflare</li><li data-c="#3ee6ff"><i></i>TensorFlow.js</li><li data-c="#2bff9a"><i></i>PWA · offline</li><li data-c="#ff2bd6"><i></i>Automação com IA</li><li data-c="#8a5cff"><i></i>Kali Linux</li><li data-c="#f7df1e"><i></i>SEI · Pergamum</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec reveal" id="timeline" aria-labelledby="tl-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>ORIGEM</span><span>ORIGEM</span><span>ORIGEM</span></div><p class="tag "><span>De uma ferramenta a um ecossistema</span></p><h2 class="sec-title" id="tl-title">Como a órbita cresceu em torno do núcleo.</h2><p class="sec-intro">Tudo começou com um único gerador de senhas. Cada novo projeto resolveu um problema real e reaproveitou a estrutura do anterior.</p></header>
+    <div class="tl-ctl"><button class="ibtn" id="tlPrev" type="button" aria-label="Anterior"><span aria-hidden="true">‹</span></button><div class="tl-prog" aria-hidden="true"><i id="tlBar"></i></div><button class="ibtn" id="tlNext" type="button" aria-label="Próximo"><span aria-hidden="true">›</span></button></div>
+    <ol class="tl" id="tlTrack" tabindex="0" aria-label="Etapas do ecossistema">
+      <li class="tl-item"><a class="frame tl-card" href="index-pt.html#entropy-cli"><span class="tl-n">01</span><span class="tl-ico" aria-hidden="true">🔒</span><span class="tl-date">A semente</span><span class="tl-title">EntroPy · CLI</span><span class="tl-desc">O projeto que deu início a tudo: um gerador de senhas em Python para o terminal, publicado no PyPI, que mede cada senha em bits de entropia.</span><span class="tl-go">Ver na órbita →</span></a></li>
+      <li class="tl-item"><a class="frame tl-card" href="index-pt.html#orbit-lab"><span class="tl-n">02</span><span class="tl-ico" aria-hidden="true">🔑</span><span class="tl-date">O laboratório</span><span class="tl-title">Laboratório de Senhas e Frases-senha</span><span class="tl-desc">A mesma ideia em novas formas: EntroPy na web, frases-senha XPhrase em três idiomas e DNAPass escrito em C++ moderno.</span><span class="tl-go">Abrir o laboratório →</span></a></li>
+      <li class="tl-item"><a class="frame tl-card" href="index-pt.html#orbit-defense"><span class="tl-n">03</span><span class="tl-ico" aria-hidden="true">🛡️</span><span class="tl-date">O escudo</span><span class="tl-title">Defesa de Domínio, E-mail e Texto</span><span class="tl-desc">O domínio gerivan.me vira estudo de caso: MTA-STS, um raio X de domínio com nota A+ e o TXT.MAG, que revela texto invisível e prompts ocultos.</span><span class="tl-go">Inspecionar o escudo →</span></a></li>
+      <li class="tl-item"><a class="frame tl-card" href="index-pt.html#orbit-ai"><span class="tl-n">04</span><span class="tl-ico" aria-hidden="true">🧠</span><span class="tl-date">A sala de aula</span><span class="tl-title">Visualização de IA</span><span class="tl-desc">O ensino vira software: redes neurais interativas que deixam qualquer pessoa ver um modelo aprendendo, direto no navegador.</span><span class="tl-go">Ver aprendendo →</span></a></li>
+      <li class="tl-item"><a class="frame tl-card" href="index-pt.html#welcome"><span class="tl-n">05</span><span class="tl-ico" aria-hidden="true">🛰️</span><span class="tl-date">2026 · O satélite</span><span class="tl-title">A STRUCTURA entra em órbita</span><span class="tl-desc">Com a órbita crescendo, a estrutura ganha casa própria: um satélite que mapeia cada projeto e mantém o padrão consistente.</span><span class="tl-go">Ler a missão →</span></a></li>
+      <li class="tl-item"><a class="frame tl-card" href="index-pt.html#orbit-productivity"><span class="tl-n">06</span><span class="tl-ico" aria-hidden="true">📅</span><span class="tl-date">Dez 2026 · Dia a dia</span><span class="tl-title">Produtividade no Dia a Dia</span><span class="tl-desc">Pensamento de segurança aplicado à rotina: Salve aí, ZapDirect e CalcDirect. Sem anúncios, sem contas, sem dados saindo do seu celular.</span><span class="tl-go">Testar as ferramentas →</span></a></li>
+      <li class="tl-item"><a class="frame tl-card" href="https://gerivan.me/" target="_blank" rel="noopener noreferrer"><span class="tl-n">07</span><span class="tl-ico" aria-hidden="true">🌐</span><span class="tl-date">2027 · O centro</span><span class="tl-title">gerivan.me, edição 2027</span><span class="tl-desc">O centro do ecossistema entra em um novo ano com o mesmo design system, o mesmo rodapé e o mesmo núcleo por trás.</span><span class="tl-go">Visitar gerivan.me ↗</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec reveal" id="terminal" aria-labelledby="term-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>SHELL</span><span>SHELL</span><span>SHELL</span></div><p class="tag "><span>Sessão de terminal</span></p><h2 class="sec-title" id="term-title">Consultando o núcleo [structura@orbit:~]</h2></header>
+    <div class="term-grid">
+      <div class="frame term"><div class="term-bar"><i></i><i></i><i></i><span>structura@orbit:~</span></div><pre class="term-out" data-cmds="[&quot;cat ~/.core/metodo.txt&quot;, &quot;# catalogar → planejar → construir → proteger → publicar&quot;, &quot;ls /orbita&quot;, &quot;# produtividade  defesa  laboratorio  ia&quot;, &quot;ping -c 1 gerivan.me&quot;, &quot;# 1 pacote enviado, 1 recebido · centro online&quot;, &quot;dig +short TXT _dmarc.gerivan.me&quot;, &quot;# \&quot;v=DMARC1; p=reject; ...\&quot;&quot;, &quot;echo $LEMA&quot;, &quot;# informação sem estrutura é apenas ruído&quot;]"><span class="t-p">┌──(structura㉿orbit)-[~]</span>
+<span class="t-p">└─$</span> whoami --core
+gerivanc · Gerivan Costa dos Santos
+<span class="t-p">┌──(structura㉿orbit)-[~]</span>
+<span class="t-p">└─$</span> cat /etc/core/perfil
+papel     : cérebro do ecossistema
+formação  : biblioteconomia · gestão de projetos · GED
+prática   : 13+ anos · MT · GO · Brasil
+foco      : documentação · projetos · segurança
+centro    : https://gerivan.me
+<span class="t-p">┌──(structura㉿orbit)-[~]</span>
+<span class="t-p">└─$</span> <span id="termType"></span><span class="caret"></span></pre></div>
+      <ul class="frame term-status"><li><span>Núcleo</span><b>@gerivanc · online</b></li><li><span>Centro</span><b>gerivan.me</b></li><li><span>Satélite</span><b>STRUCTURA.01</b></li><li><span>Órbitas</span><b>4 · 11 projetos</b></li><li><span>Política de e-mail</span><b>DMARC p=reject · MTA-STS</b></li><li><span>Monitor</span><b>a cada 15 min · 24/7</b></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec reveal" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <header class="sec-head"><div class="echo" aria-hidden="true"><span>CONECTAR</span><span>CONECTAR</span><span>CONECTAR</span></div><p class="tag "><span>Próximo passo</span></p><h2 class="sec-title" id="contact-title">Fale com o núcleo.</h2><p class="sec-intro">A STRUCTURA mantém a órbita em ordem. Ideias, dúvidas e colaborações vão direto para o cérebro por trás dela.</p></header>
+    <div class="contact-grid">
+      <div class="frame c-card"><h3>Canais</h3><ul class="c-list"><li><span class="ci-ico" aria-hidden="true">🐙</span><span class="ci-k">Núcleo</span><span class="ci-v"><a href="https://github.com/gerivanc">github.com/gerivanc</a></span></li><li><span class="ci-ico" aria-hidden="true">🌐</span><span class="ci-k">Centro</span><span class="ci-v"><a href="https://gerivan.me/">gerivan.me</a></span></li><li><span class="ci-ico" aria-hidden="true">🛰️</span><span class="ci-k">Satélite</span><span class="ci-v"><a href="https://github.com/structura01">github.com/structura01</a></span></li><li><span class="ci-ico" aria-hidden="true">📫</span><span class="ci-k">E-mail</span><span class="ci-v"><a href="mailto:ask@gerivan.me">ask@gerivan.me</a></span></li></ul>
+        <button type="button" class="btn btn-sm btn-ghost" id="copyMail" data-mail="ask@gerivan.me" data-ok="Copiado!">📋 Copiar e-mail</button></div>
+      <div class="frame c-card"><h3>Em uma frase</h3><ul class="hl"><li>🧠 <strong>@gerivanc</strong> é o cérebro: pensa, constrói e protege.</li><li>🌐 <strong>gerivan.me</strong> é o centro: onde o trabalho é mostrado.</li><li>🛰️ <strong>STRUCTURA</strong> é a estrutura: como tudo se mantém em órbita.</li></ul></div>
+    </div>
+    <div class="pj-btns center"><a class="btn" href="https://gerivan.me/" target="_blank" rel="noopener noreferrer">🌐 Visitar gerivan.me</a><a class="btn btn-ghost" href="https://github.com/gerivanc" target="_blank" rel="noopener noreferrer">🐙 Núcleo · @gerivanc</a><a class="btn btn-ghost" href="index-pt.html#projects">🛰️ Explorar a órbita</a></div>
+  </div>
+</section>
+
+</main>
+
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-quote">“Informação sem estrutura é apenas ruído.<br>Nós damos órbita à informação.”</p>
+    <div class="foot-grid">
+      <div><h2 class="foot-h">Idiomas</h2><ul class="foot-lang"><li><span aria-current="page">🇧🇷 Português — você está aqui!</span></li><li><a href="about.html" hreflang="en">🇺🇸 English version</a></li></ul></div>
+      <div><h2 class="foot-h">Licença</h2><p>Conteúdo licenciado sob a <a href="https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md">Licença MIT</a>.</p><h2 class="foot-h">Ecossistema</h2><p><a href="https://gerivan.me/">gerivan.me</a> · <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://github.com/structura01">@structura01</a></p></div>
+      <nav aria-label="Legal"><ul class="foot-legal"><li><a href="https://gerivan.me/privacy.html?lang=pt">🔒 Política de Privacidade</a></li><li><a href="https://gerivan.me/terms.html?lang=pt">📄 Termos de Uso</a></li><li><a href="https://url-status.gerivan.me/">🟢 Status do site ↗</a></li><li><a href="https://github.com/structura01/structura">💾 Código-fonte</a></li></ul></nav>
+    </div>
+    <p class="foot-motto">🛰️ STRUCTURA · órbita de @gerivanc</p>
+    <p class="foot-copy">© <span id="year">2026</span> STRUCTURA · GERIVAN COSTA DOS SANTOS · Todos os direitos reservados</p>
+    <p class="foot-keys"><kbd>T</kbd> tema · <kbd>L</kbd> idioma · <kbd>A</kbd> opções de exibição · <kbd>Home</kbd> topo</p>
+  </div>
+  <a class="totop" href="#top" aria-label="Voltar ao topo">︿</a>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+</footer>
+</body>
+</html>
