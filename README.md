@@ -59,7 +59,7 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](https://gerivan.me/#salveai)** | From a spoken “marca aí” (“put it down”) to Google Calendar in seconds, on a live wall-calendar sheet. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
 | 💬 | **[ZapDirect](https://gerivan.me/#zapdirect)** | From a phone number to a WhatsApp chat — without saving the contact. | JavaScript · PWA | [Live](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
-| 🧮 | **[CalcDirect](https://gerivan.me/#calcdirect)** 🆕 | The phone calculator with zero ads — standard, scientific, programmer, graphing, dates, currency and 13 unit converters, even offline. | JavaScript · PWA | [Live](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
+| 🧮 | **[CalcDirect](https://gerivan.me/#calcdirect)** 🆕 | The phone calculator with zero ads — standard, scientific, programmer, graphing, dates, currency and 14 unit converters, even offline. | JavaScript · PWA | [Live](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 
 ### 🛡️ Orbit · Domain, Email & Text Defense
 

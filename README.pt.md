@@ -59,7 +59,7 @@ Um ecossistema estruturado em órbita do [**@gerivanc**](https://github.com/geri
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](https://gerivan.me/index-pt.html#salveai)** | Do “marca aí” falado ao Google Agenda em segundos, numa folhinha de parede ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [No ar](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
 | 💬 | **[ZapDirect](https://gerivan.me/index-pt.html#zapdirect)** | Do número ao WhatsApp — sem salvar o contato na agenda. | JavaScript · PWA | [No ar](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
-| 🧮 | **[CalcDirect](https://gerivan.me/index-pt.html#calcdirect)** 🆕 | A calculadora do celular sem anúncios — padrão, científica, programador, gráficos, datas, moedas e 13 conversores, até offline. | JavaScript · PWA | [No ar](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
+| 🧮 | **[CalcDirect](https://gerivan.me/index-pt.html#calcdirect)** 🆕 | A calculadora do celular sem anúncios — padrão, científica, programador, gráficos, datas, moedas e 14 conversores, até offline. | JavaScript · PWA | [No ar](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 
 ### 🛡️ Órbita · Defesa de Domínio, E-mail e Texto
 
