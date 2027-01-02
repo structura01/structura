@@ -12,7 +12,7 @@ Ein strukturiertes Ökosystem im Orbit von [**@gerivanc**](https://github.com/ge
 
 [![Live site](https://img.shields.io/badge/site-structura01.github.io-00ffff?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117)](https://structura01.github.io/structura/index-de.html)
 [![Main profile](https://img.shields.io/badge/core-@gerivanc-00ffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/gerivanc)
-[![Website](https://img.shields.io/badge/web-gerivan.me-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://gerivan.me/)
+[![Website](https://img.shields.io/badge/web-gerivan.me-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://gerivan.me/index-de.html)
 [![Status](https://img.shields.io/badge/status-url--status-2ea043?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0d1117)](https://url-status.gerivan.me)
 [![Visitors](https://komarev.com/ghpvc/?username=structura01&label=VISITORS&style=for-the-badge&color=3ee6ff&labelColor=0d1117)](https://structura01.github.io/structura/index-de.html)
 [![Pages deploy](https://img.shields.io/github/deployments/structura01/structura/github-pages?label=pages&style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/structura01/structura/deployments)
@@ -59,32 +59,32 @@ Ein strukturiertes Ökosystem im Orbit von [**@gerivanc**](https://github.com/ge
 
 | | Projekt | Was es bietet | Technik | Ausprobieren | Repo |
 |:--:|---|---|---|---|---|
-| 📅 | **[Salve aí na sua Agenda](https://gerivan.me/#salveai)** | Von einem gesprochenen „marca aí“ („trag’s ein“) in Sekunden zum Google Kalender, auf einem Live-Kalenderblatt. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
-| 💬 | **[ZapDirect](https://gerivan.me/#zapdirect)** | Von der Telefonnummer zum WhatsApp-Chat – ohne den Kontakt zu speichern. | JavaScript · PWA | [Live](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
-| 🧮 | **[CalcDirect](https://gerivan.me/#calcdirect)** 🆕 | Der Handy-Taschenrechner ganz ohne Werbung – Standard, wissenschaftlich, Programmierer, Graphen, Datum, Währungen und 28 Einheitenumrechner, sogar offline. | JavaScript · PWA | [Live](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
+| 📅 | **[Salve aí na sua Agenda](https://gerivan.me/index-de.html#salveai)** | Von einem gesprochenen „marca aí“ („trag’s ein“) in Sekunden zum Google Kalender, auf einem Live-Kalenderblatt. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
+| 💬 | **[ZapDirect](https://gerivan.me/index-de.html#zapdirect)** | Von der Telefonnummer zum WhatsApp-Chat – ohne den Kontakt zu speichern. | JavaScript · PWA | [Live](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
+| 🧮 | **[CalcDirect](https://gerivan.me/index-de.html#calcdirect)** 🆕 | Der Handy-Taschenrechner ganz ohne Werbung – Standard, wissenschaftlich, Programmierer, Graphen, Datum, Währungen und 28 Einheitenumrechner, sogar offline. | JavaScript · PWA | [Live](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 
 ### 🛡️ Orbit · Schutz für Domains, E-Mails und Texte
 
 | | Projekt | Was es bietet | Technik | Ausprobieren | Repo |
 |:--:|---|---|---|---|---|
-| 🛰️ | **[DOMAIN X-RAY · url-status](https://gerivan.me/#domain-xray)** | Ein persönlicher Satellit, der jede Domain durchleuchtet und ihre Sicherheit von A+ bis F benotet. | JavaScript · GitHub Actions | [Live](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
-| 🔐 | **[MTA-STS · gerivan.me](https://gerivan.me/#mta-sts)** | Der unsichtbare Torwächter, der jede E-Mail an @gerivan.me durch einen verschlüsselten Tunnel zwingt. | RFC 8461 · RFC 8460 | [Live](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
-| 👁️ | **[TXT.MAG](https://gerivan.me/#txt-mag)** | Das Röntgengerät für unsichtbaren Text: deckt versteckte Prompts, Trojan Source und Homoglyphen auf – und signiert deine Texte unsichtbar. v1.0.6 meldet außerdem Extraktionsverlust (U+FFFD) aus PDFs. | Python · JavaScript · PWA | [Live](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
+| 🛰️ | **[DOMAIN X-RAY · url-status](https://gerivan.me/index-de.html#domain-xray)** | Ein persönlicher Satellit, der jede Domain durchleuchtet und ihre Sicherheit von A+ bis F benotet. | JavaScript · GitHub Actions | [Live](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
+| 🔐 | **[MTA-STS · gerivan.me](https://gerivan.me/index-de.html#mta-sts)** | Der unsichtbare Torwächter, der jede E-Mail an @gerivan.me durch einen verschlüsselten Tunnel zwingt. | RFC 8461 · RFC 8460 | [Live](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
+| 👁️ | **[TXT.MAG](https://gerivan.me/index-de.html#txt-mag)** | Das Röntgengerät für unsichtbaren Text: deckt versteckte Prompts, Trojan Source und Homoglyphen auf – und signiert deine Texte unsichtbar. v1.0.6 meldet außerdem Extraktionsverlust (U+FFFD) aus PDFs. | Python · JavaScript · PWA | [Live](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
 
 ### 🔑 Orbit · Labor für Passwörter und Passphrasen
 
 | | Projekt | Was es bietet | Technik | Ausprobieren | Repo |
 |:--:|---|---|---|---|---|
-| 🧩 | **[XPhrase Generation v2.0.0](https://gerivan.me/#xphrase)** | Sinnvolle Passphrasen auf Portugiesisch, Englisch und Deutsch – mit Entropie, gemessen auf die Nachkommastelle. | Python · JavaScript · PWA | [Live](https://xphrase.gerivan.me/xphrase.html) | [Repo](https://github.com/gerivanc/xphrase) |
-| 🧬 | **[DNAPass Password Generator](https://gerivan.me/#dnapass)** | Passwörter nach dem Vorbild von DNA-Nukleotidsequenzen, geschrieben in modernem C++ – einzigartig wie jedes Lebewesen. | C++ · CMake · PWA | [Live](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
-| 🌐 | **[EntroPy Password Generator · Web](https://gerivan.me/#entropy-web)** | EntroPy im Browser: 20 fertige Modi, eigene Längen und eine Entropieanzeige in Echtzeit. | JavaScript · Web | [Live](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
-| 🔒 | **[EntroPy Password Generator · CLI](https://gerivan.me/#entropy-cli)** | Das Projekt, mit dem alles begann: ein sicherer, anpassbarer Passwortgenerator in Python für das Terminal. | Python · CLI · PyPI | [PyPI](https://pypi.org/project/entropy-password-generator/) | [Repo](https://github.com/gerivanc/entropy-password-generator) |
+| 🧩 | **[XPhrase Generation v2.0.0](https://gerivan.me/index-de.html#xphrase)** | Sinnvolle Passphrasen auf Portugiesisch, Englisch und Deutsch – mit Entropie, gemessen auf die Nachkommastelle. | Python · JavaScript · PWA | [Live](https://xphrase.gerivan.me/xphrase.html) | [Repo](https://github.com/gerivanc/xphrase) |
+| 🧬 | **[DNAPass Password Generator](https://gerivan.me/index-de.html#dnapass)** | Passwörter nach dem Vorbild von DNA-Nukleotidsequenzen, geschrieben in modernem C++ – einzigartig wie jedes Lebewesen. | C++ · CMake · PWA | [Live](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
+| 🌐 | **[EntroPy Password Generator · Web](https://gerivan.me/index-de.html#entropy-web)** | EntroPy im Browser: 20 fertige Modi, eigene Längen und eine Entropieanzeige in Echtzeit. | JavaScript · Web | [Live](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
+| 🔒 | **[EntroPy Password Generator · CLI](https://gerivan.me/index-de.html#entropy-cli)** | Das Projekt, mit dem alles begann: ein sicherer, anpassbarer Passwortgenerator in Python für das Terminal. | Python · CLI · PyPI | [PyPI](https://pypi.org/project/entropy-password-generator/) | [Repo](https://github.com/gerivanc/entropy-password-generator) |
 
 ### 🧠 Orbit · KI-Visualisierung
 
 | | Projekt | Was es bietet | Technik | Ausprobieren | Repo |
 |:--:|---|---|---|---|---|
-| 🧠 | **[Transformers & Cyber Neural Network](https://gerivan.me/#neural-network)** | Zwei interaktive Visualisierungen, mit denen du einem neuronalen Netz live im Browser beim Lernen zusiehst. | JavaScript · TensorFlow.js | [Live](https://transformers.gerivan.me/) | [Repo](https://github.com/gerivanc/transformers) |
+| 🧠 | **[Transformers & Cyber Neural Network](https://gerivan.me/index-de.html#neural-network)** | Zwei interaktive Visualisierungen, mit denen du einem neuronalen Netz live im Browser beim Lernen zusiehst. | JavaScript · TensorFlow.js | [Live](https://transformers.gerivan.me/) | [Repo](https://github.com/gerivanc/transformers) |
 
 > ⭐ Hilft dir ein Projekt weiter? Dann gib ihm einen Stern – das hält die Ideen in Bewegung!
 
@@ -96,7 +96,7 @@ Ein strukturiertes Ökosystem im Orbit von [**@gerivanc**](https://github.com/ge
 
 Die deutschen und französischen Seiten werden aus den englischen erzeugt: Bearbeite die englische Seite und `i18n/de.json` / `i18n/fr.json` und führe dann `python3 tools/build_i18n.py` aus. Das Skript hält auch das Sprachmenü und die Dateiversionen auf allen Seiten synchron.
 
-Sie nutzt das Designsystem von [gerivan.me](https://gerivan.me/) und folgt denselben Sicherheitsregeln:
+Sie nutzt das Designsystem von [gerivan.me](https://gerivan.me/index-de.html) und folgt denselben Sicherheitsregeln:
 
 - 🛡️ **Strikte Content Security Policy**: keine Inline-Skripte oder -Stile; nur die eigenen Dateien der Website laufen
 - 🔤 **Selbst gehostete Schriften** (SIL OFL): Orbitron, Atkinson Hyperlegible und JetBrains Mono – keine Anfragen an fremde Schriftdienste
@@ -161,7 +161,7 @@ Inhalte stehen unter der **MIT-Lizenz**. Die Schriften in `docs/fonts/` werden u
 ---
 
 <div align="center">
-<sub>🛰️ STRUCTURA · im Orbit von <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://gerivan.me/">gerivan.me</a> · <a href="https://structura01.github.io/structura/index-de.html">structura01.github.io/structura</a></sub>
+<sub>🛰️ STRUCTURA · im Orbit von <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://gerivan.me/index-de.html">gerivan.me</a> · <a href="https://structura01.github.io/structura/index-de.html">structura01.github.io/structura</a></sub>
 <br>
 <sub>© 2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · ALLE RECHTE VORBEHALTEN</sub>
 </div>

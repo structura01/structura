@@ -12,7 +12,7 @@ Un écosystème structuré en orbite autour de [**@gerivanc**](https://github.co
 
 [![Live site](https://img.shields.io/badge/site-structura01.github.io-00ffff?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117)](https://structura01.github.io/structura/index-fr.html)
 [![Main profile](https://img.shields.io/badge/core-@gerivanc-00ffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/gerivanc)
-[![Website](https://img.shields.io/badge/web-gerivan.me-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://gerivan.me/)
+[![Website](https://img.shields.io/badge/web-gerivan.me-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://gerivan.me/index-fr.html)
 [![Status](https://img.shields.io/badge/status-url--status-2ea043?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0d1117)](https://url-status.gerivan.me)
 [![Visitors](https://komarev.com/ghpvc/?username=structura01&label=VISITORS&style=for-the-badge&color=3ee6ff&labelColor=0d1117)](https://structura01.github.io/structura/index-fr.html)
 [![Pages deploy](https://img.shields.io/github/deployments/structura01/structura/github-pages?label=pages&style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/structura01/structura/deployments)
@@ -59,32 +59,32 @@ Un écosystème structuré en orbite autour de [**@gerivanc**](https://github.co
 
 | | Projet | Ce qu’il apporte | Technologies | Essayer | Dépôt |
 |:--:|---|---|---|---|---|
-| 📅 | **[Salve aí na sua Agenda](https://gerivan.me/#salveai)** | D’un « marca aí » (« note-le ») dit à voix haute à Google Agenda en quelques secondes, sur une feuille de calendrier en direct. | JavaScript · PWA · 🇧🇷 PT-BR | [En ligne](https://salveai.gerivan.me/) | [Dépôt](https://github.com/gerivanc/salveai.gerivan.me) |
-| 💬 | **[ZapDirect](https://gerivan.me/#zapdirect)** | D’un numéro de téléphone à une conversation WhatsApp, sans enregistrer le contact. | JavaScript · PWA | [En ligne](https://zap.gerivan.me/) | [Dépôt](https://github.com/gerivanc/ZapDirect) |
-| 🧮 | **[CalcDirect](https://gerivan.me/#calcdirect)** 🆕 | La calculatrice du téléphone sans aucune publicité : standard, scientifique, programmeur, graphiques, dates, devises et 28 convertisseurs d’unités, même hors ligne. | JavaScript · PWA | [En ligne](https://calc.gerivan.me/) | [Dépôt](https://github.com/gerivanc/CalcDirect) |
+| 📅 | **[Salve aí na sua Agenda](https://gerivan.me/index-fr.html#salveai)** | D’un « marca aí » (« note-le ») dit à voix haute à Google Agenda en quelques secondes, sur une feuille de calendrier en direct. | JavaScript · PWA · 🇧🇷 PT-BR | [En ligne](https://salveai.gerivan.me/) | [Dépôt](https://github.com/gerivanc/salveai.gerivan.me) |
+| 💬 | **[ZapDirect](https://gerivan.me/index-fr.html#zapdirect)** | D’un numéro de téléphone à une conversation WhatsApp, sans enregistrer le contact. | JavaScript · PWA | [En ligne](https://zap.gerivan.me/) | [Dépôt](https://github.com/gerivanc/ZapDirect) |
+| 🧮 | **[CalcDirect](https://gerivan.me/index-fr.html#calcdirect)** 🆕 | La calculatrice du téléphone sans aucune publicité : standard, scientifique, programmeur, graphiques, dates, devises et 28 convertisseurs d’unités, même hors ligne. | JavaScript · PWA | [En ligne](https://calc.gerivan.me/) | [Dépôt](https://github.com/gerivanc/CalcDirect) |
 
 ### 🛡️ Orbite · Défense des domaines, e-mails et textes
 
 | | Projet | Ce qu’il apporte | Technologies | Essayer | Dépôt |
 |:--:|---|---|---|---|---|
-| 🛰️ | **[DOMAIN X-RAY · url-status](https://gerivan.me/#domain-xray)** | Un satellite personnel qui radiographie n’importe quel domaine et note sa sécurité de A+ à F. | JavaScript · GitHub Actions | [En ligne](https://url-status.gerivan.me/) | [Dépôt](https://github.com/gerivanc/url-status) |
-| 🔐 | **[MTA-STS · gerivan.me](https://gerivan.me/#mta-sts)** | Le gardien invisible qui fait passer chaque e-mail destiné à @gerivan.me par un tunnel chiffré. | RFC 8461 · RFC 8460 | [En ligne](https://mta-sts.gerivan.me/) | [Dépôt](https://github.com/gerivanc/mta-sts.gerivan.me) |
-| 👁️ | **[TXT.MAG](https://gerivan.me/#txt-mag)** | La radiographie du texte invisible : révèle les prompts cachés, Trojan Source et les homoglyphes — et signe vos textes de façon invisible. La v1.0.6 signale aussi les pertes d’extraction (U+FFFD) des PDF. | Python · JavaScript · PWA | [En ligne](https://txt-mag.gerivan.me/) | [Dépôt](https://github.com/gerivanc/TXT.MAG) |
+| 🛰️ | **[DOMAIN X-RAY · url-status](https://gerivan.me/index-fr.html#domain-xray)** | Un satellite personnel qui radiographie n’importe quel domaine et note sa sécurité de A+ à F. | JavaScript · GitHub Actions | [En ligne](https://url-status.gerivan.me/) | [Dépôt](https://github.com/gerivanc/url-status) |
+| 🔐 | **[MTA-STS · gerivan.me](https://gerivan.me/index-fr.html#mta-sts)** | Le gardien invisible qui fait passer chaque e-mail destiné à @gerivan.me par un tunnel chiffré. | RFC 8461 · RFC 8460 | [En ligne](https://mta-sts.gerivan.me/) | [Dépôt](https://github.com/gerivanc/mta-sts.gerivan.me) |
+| 👁️ | **[TXT.MAG](https://gerivan.me/index-fr.html#txt-mag)** | La radiographie du texte invisible : révèle les prompts cachés, Trojan Source et les homoglyphes — et signe vos textes de façon invisible. La v1.0.6 signale aussi les pertes d’extraction (U+FFFD) des PDF. | Python · JavaScript · PWA | [En ligne](https://txt-mag.gerivan.me/) | [Dépôt](https://github.com/gerivanc/TXT.MAG) |
 
 ### 🔑 Orbite · Laboratoire de mots et phrases de passe
 
 | | Projet | Ce qu’il apporte | Technologies | Essayer | Dépôt |
 |:--:|---|---|---|---|---|
-| 🧩 | **[XPhrase Generation v2.0.0](https://gerivan.me/#xphrase)** | Des phrases de passe qui ont du sens, en portugais, en anglais et en allemand, avec une entropie mesurée à la décimale près. | Python · JavaScript · PWA | [En ligne](https://xphrase.gerivan.me/xphrase.html) | [Dépôt](https://github.com/gerivanc/xphrase) |
-| 🧬 | **[DNAPass Password Generator](https://gerivan.me/#dnapass)** | Des mots de passe inspirés des séquences de nucléotides de l’ADN, écrits en C++ moderne — uniques comme chaque être vivant. | C++ · CMake · PWA | [En ligne](https://dnapass.gerivan.me/dnapass.html) | [Dépôt](https://github.com/gerivanc/dnapass-password-generator) |
-| 🌐 | **[EntroPy Password Generator · Web](https://gerivan.me/#entropy-web)** | EntroPy dans le navigateur : 20 modes prêts à l’emploi, longueurs personnalisées et entropie affichée en direct. | JavaScript · Web | [En ligne](https://entropy.gerivan.me/entropyweb.html) | [Dépôt](https://github.com/gerivanc/entropy-password-web) |
-| 🔒 | **[EntroPy Password Generator · CLI](https://gerivan.me/#entropy-cli)** | Le projet par lequel tout a commencé : un générateur de mots de passe en Python, sûr et personnalisable, pour le terminal. | Python · CLI · PyPI | [PyPI](https://pypi.org/project/entropy-password-generator/) | [Dépôt](https://github.com/gerivanc/entropy-password-generator) |
+| 🧩 | **[XPhrase Generation v2.0.0](https://gerivan.me/index-fr.html#xphrase)** | Des phrases de passe qui ont du sens, en portugais, en anglais et en allemand, avec une entropie mesurée à la décimale près. | Python · JavaScript · PWA | [En ligne](https://xphrase.gerivan.me/xphrase.html) | [Dépôt](https://github.com/gerivanc/xphrase) |
+| 🧬 | **[DNAPass Password Generator](https://gerivan.me/index-fr.html#dnapass)** | Des mots de passe inspirés des séquences de nucléotides de l’ADN, écrits en C++ moderne — uniques comme chaque être vivant. | C++ · CMake · PWA | [En ligne](https://dnapass.gerivan.me/dnapass.html) | [Dépôt](https://github.com/gerivanc/dnapass-password-generator) |
+| 🌐 | **[EntroPy Password Generator · Web](https://gerivan.me/index-fr.html#entropy-web)** | EntroPy dans le navigateur : 20 modes prêts à l’emploi, longueurs personnalisées et entropie affichée en direct. | JavaScript · Web | [En ligne](https://entropy.gerivan.me/entropyweb.html) | [Dépôt](https://github.com/gerivanc/entropy-password-web) |
+| 🔒 | **[EntroPy Password Generator · CLI](https://gerivan.me/index-fr.html#entropy-cli)** | Le projet par lequel tout a commencé : un générateur de mots de passe en Python, sûr et personnalisable, pour le terminal. | Python · CLI · PyPI | [PyPI](https://pypi.org/project/entropy-password-generator/) | [Dépôt](https://github.com/gerivanc/entropy-password-generator) |
 
 ### 🧠 Orbite · Visualisation de l’IA
 
 | | Projet | Ce qu’il apporte | Technologies | Essayer | Dépôt |
 |:--:|---|---|---|---|---|
-| 🧠 | **[Transformers & Cyber Neural Network](https://gerivan.me/#neural-network)** | Deux visualisations interactives pour regarder un réseau de neurones apprendre, en direct dans le navigateur. | JavaScript · TensorFlow.js | [En ligne](https://transformers.gerivan.me/) | [Dépôt](https://github.com/gerivanc/transformers) |
+| 🧠 | **[Transformers & Cyber Neural Network](https://gerivan.me/index-fr.html#neural-network)** | Deux visualisations interactives pour regarder un réseau de neurones apprendre, en direct dans le navigateur. | JavaScript · TensorFlow.js | [En ligne](https://transformers.gerivan.me/) | [Dépôt](https://github.com/gerivanc/transformers) |
 
 > ⭐ Si un projet vous aide, donnez-lui une étoile : cela fait circuler les idées !
 
@@ -96,7 +96,7 @@ Un écosystème structuré en orbite autour de [**@gerivanc**](https://github.co
 
 Les pages allemandes et françaises sont générées à partir des pages anglaises : modifiez la page anglaise et `i18n/de.json` / `i18n/fr.json`, puis lancez `python3 tools/build_i18n.py`. Le script synchronise aussi le menu des langues et la version des fichiers sur toutes les pages.
 
-Il partage le système de design de [gerivan.me](https://gerivan.me/) et suit les mêmes règles de sécurité :
+Il partage le système de design de [gerivan.me](https://gerivan.me/index-fr.html) et suit les mêmes règles de sécurité :
 
 - 🛡️ **Content Security Policy stricte** : aucun script ni style inline ; seuls les fichiers du site s’exécutent
 - 🔤 **Polices auto-hébergées** (SIL OFL) : Orbitron, Atkinson Hyperlegible et JetBrains Mono — aucune requête vers un service de polices tiers
@@ -161,7 +161,7 @@ Contenu sous **licence MIT**. Les polices de `docs/fonts/` sont distribuées sou
 ---
 
 <div align="center">
-<sub>🛰️ STRUCTURA · en orbite autour de <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://gerivan.me/">gerivan.me</a> · <a href="https://structura01.github.io/structura/index-fr.html">structura01.github.io/structura</a></sub>
+<sub>🛰️ STRUCTURA · en orbite autour de <a href="https://github.com/gerivanc">@gerivanc</a> · <a href="https://gerivan.me/index-fr.html">gerivan.me</a> · <a href="https://structura01.github.io/structura/index-fr.html">structura01.github.io/structura</a></sub>
 <br>
 <sub>© 2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · TOUS DROITS RÉSERVÉS</sub>
 </div>

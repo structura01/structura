@@ -135,7 +135,8 @@ def translate(doc, fn):
 def localize_links(doc, lang):
     for p in PAGES:
         doc = re.sub(rf'href="{p}\.html(?=["#])', f'href="{fname(p, lang)}', doc)
-    return doc
+    # the hub (gerivan.me) has the same languages: open it in the reader's one
+    return re.sub(r'href="https://gerivan\.me/(?=["#])', f'href="https://gerivan.me/index-{lang}.html', doc)
 
 
 def build():
