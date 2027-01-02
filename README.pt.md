@@ -17,7 +17,9 @@ Um ecossistema estruturado em órbita do [**@gerivanc**](https://github.com/geri
 [![Visitantes](https://komarev.com/ghpvc/?username=structura01&label=VISITANTES&style=for-the-badge&color=3ee6ff&labelColor=0d1117)](https://structura01.github.io/structura/index-pt.html)
 [![Deploy do Pages](https://img.shields.io/github/deployments/structura01/structura/github-pages?label=pages&style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/structura01/structura/deployments)
 
-**[🌐 Visitar o site](https://structura01.github.io/structura/index-pt.html)** · **[🇺🇸 Read in English](README.md)**
+**[🌐 Visitar o site](https://structura01.github.io/structura/index-pt.html)**
+
+🇩🇪 [Deutsch](README.de.md) · 🇺🇸 [English](README.md) · 🇫🇷 [Français](README.fr.md) · 🇧🇷 **Português**
 
 </div>
 
@@ -90,7 +92,9 @@ Um ecossistema estruturado em órbita do [**@gerivanc**](https://github.com/geri
 
 ## 🌐 O site
 
-**[structura01.github.io/structura](https://structura01.github.io/structura/index-pt.html)** — publicado pelo GitHub Pages a partir da pasta `docs/` da branch `main`, em **inglês** (`index.html`) e **português** (`index-pt.html`).
+**[structura01.github.io/structura](https://structura01.github.io/structura/index-pt.html)** — publicado pelo GitHub Pages a partir da pasta `docs/` da branch `main`, em quatro idiomas: **alemão** (`index-de.html`), **inglês** (`index.html`), **francês** (`index-fr.html`) e **português** (`index-pt.html`).
+
+As páginas em alemão e francês são geradas a partir das páginas em inglês: edite a página em inglês e os arquivos `i18n/de.json` / `i18n/fr.json` e rode `python3 tools/build_i18n.py`. Ele também mantém o menu de idiomas e a versão dos arquivos iguais em todas as páginas.
 
 Usa o mesmo sistema visual do [gerivan.me](https://gerivan.me/index-pt.html) e segue as mesmas regras de segurança:
 
@@ -106,15 +110,23 @@ Usa o mesmo sistema visual do [gerivan.me](https://gerivan.me/index-pt.html) e s
 ```text
 structura/
 ├── README.md            ← versão em inglês (principal)
+├── README.de.md         ← versão em alemão
+├── README.fr.md         ← versão em francês
 ├── README.pt.md         ← você está aqui (português)
 ├── assets/              ← artes do README (banner da órbita, logo)
 ├── docs/                ← site do GitHub Pages
 │   ├── index.html       ← página em inglês
+│   ├── index-de.html    ← página em alemão (gerada)
+│   ├── index-fr.html    ← página em francês (gerada)
 │   ├── index-pt.html    ← página em português
 │   ├── about.html       ← página Sobre (inglês)
+│   ├── about-de.html    ← página Sobre (alemão, gerada)
+│   ├── about-fr.html    ← página Sobre (francês, gerada)
 │   ├── about-pt.html    ← página Sobre (português)
 │   ├── assets/          ← CSS, JS, favicons, imagem Open Graph
 │   └── fonts/           ← fontes hospedadas + licenças (OFL)
+├── i18n/                ← textos em alemão e francês
+├── tools/               ← gerador de idiomas (build_i18n.py)
 └── extras/              ← material de marca (bio do GitHub, avatar, prévias)
 ```
 
