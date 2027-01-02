@@ -17,7 +17,9 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 [![Visitors](https://komarev.com/ghpvc/?username=structura01&label=VISITORS&style=for-the-badge&color=3ee6ff&labelColor=0d1117)](https://structura01.github.io/structura/)
 [![Pages deploy](https://img.shields.io/github/deployments/structura01/structura/github-pages?label=pages&style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/structura01/structura/deployments)
 
-**[🌐 Visit the site](https://structura01.github.io/structura/)** · **[🇧🇷 Leia em português](README.pt.md)**
+**[🌐 Visit the site](https://structura01.github.io/structura/)**
+
+🇩🇪 [Deutsch](README.de.md) · 🇺🇸 **English** · 🇫🇷 [Français](README.fr.md) · 🇧🇷 [Português](README.pt.md)
 
 </div>
 
@@ -90,7 +92,9 @@ A structured ecosystem orbiting [**@gerivanc**](https://github.com/gerivanc): re
 
 ## 🌐 The website
 
-**[structura01.github.io/structura](https://structura01.github.io/structura/)** — published with GitHub Pages from the `docs/` folder of the `main` branch, in **English** (`index.html`) and **Portuguese** (`index-pt.html`).
+**[structura01.github.io/structura](https://structura01.github.io/structura/)** — published with GitHub Pages from the `docs/` folder of the `main` branch, in four languages: **German** (`index-de.html`), **English** (`index.html`), **French** (`index-fr.html`) and **Portuguese** (`index-pt.html`).
+
+The German and French pages are generated from the English ones: edit the English page and `i18n/de.json` / `i18n/fr.json`, then run `python3 tools/build_i18n.py`. It also keeps the language menu and the asset versions in sync on every page.
 
 It shares the design system of [gerivan.me](https://gerivan.me) and follows the same security rules:
 
@@ -106,15 +110,23 @@ It shares the design system of [gerivan.me](https://gerivan.me) and follows the 
 ```text
 structura/
 ├── README.md            ← you are here (English)
+├── README.de.md         ← German version
+├── README.fr.md         ← French version
 ├── README.pt.md         ← Portuguese version
 ├── assets/              ← README artwork (orbit banner, logo)
 ├── docs/                ← GitHub Pages site
 │   ├── index.html       ← English page
+│   ├── index-de.html    ← German page (generated)
+│   ├── index-fr.html    ← French page (generated)
 │   ├── index-pt.html    ← Portuguese page
 │   ├── about.html       ← About page (English)
+│   ├── about-de.html    ← About page (German, generated)
+│   ├── about-fr.html    ← About page (French, generated)
 │   ├── about-pt.html    ← About page (Portuguese)
 │   ├── assets/          ← CSS, JS, favicons, Open Graph image
 │   └── fonts/           ← self-hosted fonts + licenses (OFL)
+├── i18n/                ← German and French texts
+├── tools/               ← language builder (build_i18n.py)
 └── extras/              ← brand material (GitHub bio, avatar, previews)
 ```
 

@@ -56,3 +56,6 @@
 .topbar.menu-open .tb-in .tb-nav a::after { left: .3rem; right: auto; width: 2.5rem; bottom: .45rem; }
 .topbar.menu-open .tb-in .tb-nav a:hover, .topbar.menu-open .tb-in .tb-nav a:focus-visible { color: var(--c); background: rgba(62, 230, 255, .06); }
 @media (max-width: 400px) { .topbar .tb-in { gap: .6rem; } .topbar .tb-act { gap: .35rem; } }
+
+/* long German compound words in the About cards */
+.pillars h3 { hyphens: auto; overflow-wrap: anywhere; }

@@ -14,7 +14,7 @@
   function moving() { return R.getAttribute('data-motion') !== 'off'; }
   function dark() { return R.getAttribute('data-theme') !== 'light'; }
   function json(el, attr) { try { return JSON.parse(el.getAttribute(attr)); } catch (e) { return []; } }
-  var PT = /^pt/i.test(R.lang);
+  var COPIED = { en: 'Copied!', pt: 'Copiado!', de: 'Kopiert!', fr: 'Copié\u00a0!' }[R.lang.slice(0, 2)] || 'Copied!';
   var rnd = function (a, b) { return a + Math.random() * (b - a); };
 
   /* secure random integer in [0, n) without modulo bias */
@@ -62,6 +62,31 @@
     addEventListener('resize', function () { if (menuOpen() && getComputedStyle(menuBtn).display === 'none') setMenu(false); });
   }
 
+  /* ---------------------------------------------------------------- language menu (DE · EN · FR · PT)
+     A <details> list, so it works without JS; here it also closes on Esc / outside click and remembers a
+     manual choice. Visitors whose browser prefers another available language get one discreet offer. */
+  var lm = $('#langMenu');
+  function nextLang() { var ls = $$('a', lm), i = ls.findIndex(function (a) { return a.hasAttribute('aria-current'); }); return ls[(i + 1) % ls.length]; }
+  if (lm) {
+    D.addEventListener('click', function (e) { if (lm.open && !lm.contains(e.target)) lm.open = false; });
+    lm.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lm.open) { e.stopPropagation(); lm.open = false; $('summary', lm).focus(); } });
+    $$('.lang a, .foot-lang a').forEach(function (a) { a.addEventListener('click', function () { store('lang-pick', '1'); }); });
+    (function offer() {
+      if (store('lang-pick') === '1') return;
+      var want = null;
+      (navigator.languages || [navigator.language || '']).some(function (l) { return (want = $('a[hreflang^="' + String(l).slice(0, 2).toLowerCase() + '"]', lm)); });
+      if (!want || want.hasAttribute('aria-current')) return;
+      var box = D.createElement('aside'), p = D.createElement('p'), go = D.createElement('a'), x = D.createElement('button');
+      box.className = 'lang-sug'; box.lang = want.lang; p.textContent = want.getAttribute('data-sug');
+      go.className = 'btn btn-sm'; go.href = want.getAttribute('href'); go.hreflang = want.hreflang; go.textContent = want.getAttribute('data-go');
+      x.type = 'button'; x.className = 'lang-sug-x'; x.textContent = '✕'; x.setAttribute('aria-label', want.getAttribute('data-no'));
+      function seen() { store('lang-pick', '1'); box.remove(); }
+      go.addEventListener('click', seen); x.addEventListener('click', seen);
+      box.appendChild(p); box.appendChild(go); box.appendChild(x);
+      setTimeout(function () { D.body.appendChild(box); }, 2500);
+    })();
+  }
+
   /* ---------------------------------------------------------------- toast */
   var toastT;
   function toast(msg) {
@@ -70,7 +95,7 @@
     clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('show'); }, 1800);
   }
   function copy(text, ok) {
-    function done() { toast(ok || (PT ? 'Copiado!' : 'Copied!')); }
+    function done() { toast(ok || COPIED); }
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, function () {});
     else { var ta = D.createElement('textarea'); ta.value = text; D.body.appendChild(ta); ta.select(); try { D.execCommand('copy'); done(); } catch (e) {} ta.remove(); }
   }
@@ -159,7 +184,7 @@
     var k = (e.key || '').toLowerCase();
     if (k === 't') setPref('theme', dark() ? 'light' : 'dark');
     else if (k === 'a') togglePanel();
-    else if (k === 'l') { var l = $('.lang'); if (l) location.href = l.href; }
+    else if (k === 'l' && lm) { store('lang-pick', '1'); location.href = nextLang().href; }
   });
 
   /* ---------------------------------------------------------------- galaxy orbit (background)
